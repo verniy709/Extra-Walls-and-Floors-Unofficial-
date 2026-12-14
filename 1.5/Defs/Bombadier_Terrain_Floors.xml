@@ -1,9 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
-<!-- Extra Fine Carpet Colours -->
-
-<!--
+  <!-- Extra Fine Carpet Colours -->
+  <!--
 
  <TerrainDef ParentName="CarpetFineBase">
     <defName>CarpetFineIvy</defName>
@@ -46,14 +44,11 @@
   </TerrainDef>
   
   -->
-
   <!-- Stony Floors -->
-  
-<!-- Irregular Paving -->
-
+  <!-- Irregular Paving -->
   <TerrainDef Abstract="True" ParentName="FloorBase" Name="Bombadier_IrregularStoneBase">
     <renderPrecedence>220</renderPrecedence>
-    <description>Stone paving laid decorativly. Nice to look at but requires time to position and lay.</description>
+    <description>Decorative paving made from irregular stones. Attractive, but time-consuming to arrange and lay.</description>
     <texturePath>Terrain/Surfaces/IrregularPaving</texturePath>
     <statBases>
       <WorkToBuild>1100</WorkToBuild>
@@ -65,10 +60,10 @@
     </researchPrerequisites>
     <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_IrregularStoneBase">
     <defName>IrregularSandstone</defName>
-    <label>sandstone paving</label>
+    <label>sandstone irregular paving</label>
     <color>(126,104,94)</color>
     <costList>
       <BlocksSandstone>4</BlocksSandstone>
@@ -77,7 +72,7 @@
 
   <TerrainDef ParentName="Bombadier_IrregularStoneBase">
     <defName>IrregularGranite</defName>
-    <label>granite paving</label>
+    <label>granite irregular paving</label>
     <color>(105,95,97)</color>
     <costList>
       <BlocksGranite>4</BlocksGranite>
@@ -86,7 +81,7 @@
 
   <TerrainDef ParentName="Bombadier_IrregularStoneBase">
     <defName>IrregularLimestone</defName>
-    <label>limestone paving</label>
+    <label>limestone irregular paving</label>
     <color>(158,153,135)</color>
     <costList>
       <BlocksLimestone>4</BlocksLimestone>
@@ -95,22 +90,22 @@
 
   <TerrainDef ParentName="Bombadier_IrregularStoneBase">
     <defName>IrregularSlate</defName>
-    <label>slate paving</label>
+    <label>slate irregular paving</label>
     <color>(100,100,100)</color>
     <costList>
       <BlocksSlate>4</BlocksSlate>
-  </costList>
+    </costList>
   </TerrainDef>
 
   <TerrainDef ParentName="Bombadier_IrregularStoneBase">
     <defName>IrregularMarble</defName>
-    <label>marble paving</label>
+    <label>marble irregular paving</label>
     <color>(132,135,132)</color>
     <costList>
       <BlocksMarble>4</BlocksMarble>
     </costList>
   </TerrainDef>
-  
+
   <!--
   
   <TerrainDef ParentName="Bombadier_IrregularStoneBase">
@@ -124,10 +119,9 @@
   
   -->
   <!-- Stone Blocks -->
-  
   <TerrainDef Abstract="True" ParentName="FloorBase" Name="Bombadier_StoneBlocksBase">
     <renderPrecedence>220</renderPrecedence>
-    <description>Moderatly uniformed stone block paving. Great for walkways.</description>
+    <description>Paving made from fairly uniform stone blocks. Well suited to paths and walkways.</description>
     <texturePath>Terrain/Surfaces/StoneBlocks</texturePath>
     <statBases>
       <WorkToBuild>1100</WorkToBuild>
@@ -139,10 +133,10 @@
     </researchPrerequisites>
     <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_StoneBlocksBase">
     <defName>SandstoneBlocks</defName>
-    <label>sandstone blocks</label>
+    <label>sandstone block paving</label>
     <color>(126,104,94)</color>
     <costList>
       <BlocksSandstone>4</BlocksSandstone>
@@ -151,7 +145,7 @@
 
   <TerrainDef ParentName="Bombadier_StoneBlocksBase">
     <defName>GraniteBlocks</defName>
-    <label>granite blocks</label>
+    <label>granite block paving</label>
     <color>(105,95,97)</color>
     <costList>
       <BlocksGranite>4</BlocksGranite>
@@ -160,7 +154,7 @@
 
   <TerrainDef ParentName="Bombadier_StoneBlocksBase">
     <defName>LimestoneBlocks</defName>
-    <label>limestone blocks</label>
+    <label>limestone block paving</label>
     <color>(158,153,135)</color>
     <costList>
       <BlocksLimestone>4</BlocksLimestone>
@@ -169,21 +163,22 @@
 
   <TerrainDef ParentName="Bombadier_StoneBlocksBase">
     <defName>SlateBlocks</defName>
-    <label>slate blocks</label>
+    <label>slate block paving</label>
     <color>(100,100,100)</color>
     <costList>
       <BlocksSlate>4</BlocksSlate>
-  </costList>
+    </costList>
   </TerrainDef>
 
   <TerrainDef ParentName="Bombadier_StoneBlocksBase">
     <defName>MarbleBlocks</defName>
-    <label>marble blocks</label>
+    <label>marble block paving</label>
     <color>(132,135,132)</color>
     <costList>
       <BlocksMarble>4</BlocksMarble>
     </costList>
   </TerrainDef>
+
   <!--
    <TerrainDef ParentName="Bombadier_StoneBlocksBase">
     <defName>TarclayBlocks</defName>
@@ -194,11 +189,10 @@
     </costList>
   </TerrainDef>
   -->
-    <!-- Smooth Stone -->
-  
+  <!-- Smooth Stone -->
   <TerrainDef Abstract="True" ParentName="FloorBase" Name="Bombadier_SmoothStoneBase">
     <renderPrecedence>220</renderPrecedence>
-    <description>Stone, tightly packed and smoothed. Can be used to extend a cave system outside or fill gaps.</description>
+    <description>Closely fitted stonework with a smooth finish. Useful for extending a cave floor outdoors or filling gaps in existing stone flooring.</description>
     <texturePath>Terrain/Surfaces/SmoothedStone</texturePath>
     <statBases>
       <WorkToBuild>1100</WorkToBuild>
@@ -210,10 +204,10 @@
     </researchPrerequisites>
     <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_SmoothStoneBase">
     <defName>SmoothSandstone</defName>
-    <label>smoothed sandstone</label>
+    <label>smooth sandstone floor</label>
     <color>(126,104,94)</color>
     <costList>
       <BlocksSandstone>4</BlocksSandstone>
@@ -222,7 +216,7 @@
 
   <TerrainDef ParentName="Bombadier_SmoothStoneBase">
     <defName>SmoothGranite</defName>
-    <label>smoothed granite</label>
+    <label>smooth granite floor</label>
     <color>(105,95,97)</color>
     <costList>
       <BlocksGranite>4</BlocksGranite>
@@ -231,7 +225,7 @@
 
   <TerrainDef ParentName="Bombadier_SmoothStoneBase">
     <defName>SmoothLimestone</defName>
-    <label>smoothed limestone</label>
+    <label>smooth limestone floor</label>
     <color>(158,153,135)</color>
     <costList>
       <BlocksLimestone>4</BlocksLimestone>
@@ -240,21 +234,22 @@
 
   <TerrainDef ParentName="Bombadier_SmoothStoneBase">
     <defName>SmoothSlate</defName>
-    <label>smoothed slate</label>
+    <label>smooth slate floor</label>
     <color>(100,100,100)</color>
     <costList>
       <BlocksSlate>4</BlocksSlate>
-  </costList>
+    </costList>
   </TerrainDef>
 
   <TerrainDef ParentName="Bombadier_SmoothStoneBase">
     <defName>SmoothMarble</defName>
-    <label>smoothed marble</label>
+    <label>smooth marble floor</label>
     <color>(132,135,132)</color>
     <costList>
       <BlocksMarble>4</BlocksMarble>
     </costList>
   </TerrainDef>
+
   <!--
   <TerrainDef ParentName="Bombadier_SmoothStoneBase">
     <defName>SmoothTarclay</defName>
@@ -265,11 +260,10 @@
     </costList>
   </TerrainDef>
   -->
-   <!-- Ornate Stone -->
-  
+  <!-- Ornate Stone -->
   <TerrainDef Abstract="True" ParentName="FloorBase" Name="Bombadier_OrnateStoneBase">
     <renderPrecedence>220</renderPrecedence>
-    <description>Stone, elegantly patterned and laid. Often found in grand stone structures.</description>
+    <description>Stone flooring laid in elegant patterns, often found in grand stone buildings.</description>
     <texturePath>Terrain/Surfaces/OrnateStone</texturePath>
     <statBases>
       <WorkToBuild>5000</WorkToBuild>
@@ -279,16 +273,16 @@
     <researchPrerequisites>
       <li>Stonecutting</li>
     </researchPrerequisites>
-	<tags>
+    <tags>
       <li>FineFloor</li>
     </tags>
-     <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
     <resourcesFractionWhenDeconstructed>0.15</resourcesFractionWhenDeconstructed>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_OrnateStoneBase">
     <defName>OrnateSandstone</defName>
-    <label>ornate sandstone</label>
+    <label>ornate sandstone floor</label>
     <color>(126,104,94)</color>
     <costList>
       <BlocksSandstone>20</BlocksSandstone>
@@ -297,7 +291,7 @@
 
   <TerrainDef ParentName="Bombadier_OrnateStoneBase">
     <defName>OrnateGranite</defName>
-    <label>ornate granite</label>
+    <label>ornate granite floor</label>
     <color>(105,95,97)</color>
     <costList>
       <BlocksGranite>20</BlocksGranite>
@@ -306,7 +300,7 @@
 
   <TerrainDef ParentName="Bombadier_OrnateStoneBase">
     <defName>OrnateLimestone</defName>
-    <label>ornate limestone</label>
+    <label>ornate limestone floor</label>
     <color>(158,153,135)</color>
     <costList>
       <BlocksLimestone>20</BlocksLimestone>
@@ -315,21 +309,22 @@
 
   <TerrainDef ParentName="Bombadier_OrnateStoneBase">
     <defName>OrnateSlate</defName>
-    <label>ornate slate</label>
+    <label>ornate slate floor</label>
     <color>(100,100,100)</color>
     <costList>
       <BlocksSlate>20</BlocksSlate>
-  </costList>
+    </costList>
   </TerrainDef>
 
   <TerrainDef ParentName="Bombadier_OrnateStoneBase">
     <defName>OrnateMarble</defName>
-    <label>ornate marble</label>
+    <label>ornate marble floor</label>
     <color>(132,135,132)</color>
     <costList>
       <BlocksMarble>20</BlocksMarble>
     </costList>
   </TerrainDef>
+
   <!--
   <TerrainDef ParentName="Bombadier_OrnateStoneBase">
     <defName>OrnateTarclay</defName>
@@ -342,11 +337,10 @@
   
   
   -->
-    <!-- Mosaic Tile -->
-  
+  <!-- Mosaic Tile -->
   <TerrainDef Abstract="True" ParentName="FloorBase" Name="Bombadier_MosaicTileBase">
     <renderPrecedence>220</renderPrecedence>
-    <description>Small stone tiles laid to create artistic patterns. Very pretty.</description>
+    <description>Small stone tiles arranged into artistic patterns. Highly decorative.</description>
     <texturePath>Terrain/Surfaces/MosaicTile</texturePath>
     <statBases>
       <WorkToBuild>5000</WorkToBuild>
@@ -356,13 +350,13 @@
     <researchPrerequisites>
       <li>Stonecutting</li>
     </researchPrerequisites>
-	<tags>
+    <tags>
       <li>FineFloor</li>
     </tags>
     <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
     <resourcesFractionWhenDeconstructed>0.15</resourcesFractionWhenDeconstructed>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_MosaicTileBase">
     <defName>SandstoneMosaicTile</defName>
     <label>sandstone mosaic tile</label>
@@ -396,7 +390,7 @@
     <color>(100,100,100)</color>
     <costList>
       <BlocksSlate>20</BlocksSlate>
-  </costList>
+    </costList>
   </TerrainDef>
 
   <TerrainDef ParentName="Bombadier_MosaicTileBase">
@@ -407,7 +401,7 @@
       <BlocksMarble>20</BlocksMarble>
     </costList>
   </TerrainDef>
-  
+
   <!--
   
   <TerrainDef ParentName="Bombadier_MosaicTileBase">
@@ -419,11 +413,10 @@
     </costList>
   </TerrainDef>
   -->
-   <!-- Chequered Tile -->
-  
+  <!-- Chequered Tile -->
   <TerrainDef Abstract="True" ParentName="FloorBase" Name="Bombadier_ChequeredTileBase">
     <renderPrecedence>220</renderPrecedence>
-    <description>Light and dark stone tiles laid in a chequered pattern.</description>
+    <description>Light and dark stone tiles arranged in a checkerboard pattern.</description>
     <texturePath>Terrain/Surfaces/ChequeredTile</texturePath>
     <statBases>
       <WorkToBuild>1100</WorkToBuild>
@@ -435,10 +428,10 @@
     </researchPrerequisites>
     <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_ChequeredTileBase">
     <defName>SandstoneChequeredTile</defName>
-    <label>sandstone chequered tile</label>
+    <label>sandstone checkered tile</label>
     <color>(126,104,94)</color>
     <costList>
       <BlocksSandstone>4</BlocksSandstone>
@@ -447,7 +440,7 @@
 
   <TerrainDef ParentName="Bombadier_ChequeredTileBase">
     <defName>GraniteChequeredTile</defName>
-    <label>granite chequered tile</label>
+    <label>granite checkered tile</label>
     <color>(105,95,97)</color>
     <costList>
       <BlocksGranite>4</BlocksGranite>
@@ -456,7 +449,7 @@
 
   <TerrainDef ParentName="Bombadier_ChequeredTileBase">
     <defName>LimestoneChequeredTile</defName>
-    <label>limestone chequered tile</label>
+    <label>limestone checkered tile</label>
     <color>(158,153,135)</color>
     <costList>
       <BlocksLimestone>4</BlocksLimestone>
@@ -465,21 +458,22 @@
 
   <TerrainDef ParentName="Bombadier_ChequeredTileBase">
     <defName>SlateChequeredTile</defName>
-    <label>slate chequered tile</label>
+    <label>slate checkered tile</label>
     <color>(100,100,100)</color>
     <costList>
       <BlocksSlate>4</BlocksSlate>
-  </costList>
+    </costList>
   </TerrainDef>
 
   <TerrainDef ParentName="Bombadier_ChequeredTileBase">
     <defName>MarbleChequeredTile</defName>
-    <label>marble chequered tile</label>
+    <label>marble checkered tile</label>
     <color>(132,135,132)</color>
     <costList>
       <BlocksMarble>4</BlocksMarble>
     </costList>
   </TerrainDef>
+
   <!--
   <TerrainDef ParentName="Bombadier_ChequeredTileBase">
     <defName>TarclayChequeredTile</defName>
@@ -490,9 +484,8 @@
     </costList>
   </TerrainDef>
   -->
-     <!-- Smooth Tile -->
-	 
-	 <!--
+  <!-- Smooth Tile -->
+  <!--
   
   <TerrainDef Abstract="True" ParentName="FloorBase" Name="SmoothTileBase">
     <renderPrecedence>220</renderPrecedence>
@@ -555,12 +548,10 @@
   </TerrainDef>
   
   -->
-  
-   <!-- Tribal Stone -->
-  
-   <TerrainDef Abstract="True" ParentName="FloorBase" Name="Bombadier_TribalTilesA">
+  <!-- Tribal Stone -->
+  <TerrainDef Abstract="True" ParentName="FloorBase" Name="Bombadier_TribalTilesA">
     <renderPrecedence>220</renderPrecedence>
-    <description>Intricately decorated stone tiles.</description>
+    <description>Stone tiles adorned with intricate decorative patterns.</description>
     <texturePath>Terrain/Surfaces/TribalTilesA</texturePath>
     <statBases>
       <WorkToBuild>2500</WorkToBuild>
@@ -570,19 +561,18 @@
     <researchPrerequisites>
       <li>Stonecutting</li>
     </researchPrerequisites>
-	<tags>
+    <tags>
       <li>FineFloor</li>
     </tags>
     <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
-	<resourcesFractionWhenDeconstructed>0.5</resourcesFractionWhenDeconstructed>
+    <resourcesFractionWhenDeconstructed>0.5</resourcesFractionWhenDeconstructed>
   </TerrainDef>
-  
+
   <!-- Tribal A -->
-  
   <TerrainDef ParentName="Bombadier_TribalTilesA">
     <defName>TribalTilesSandstone</defName>
-    <label>sandstone tribal tiles</label>
-	<color>(126,104,94)</color>
+    <label>sandstone tribal tile (A)</label>
+    <color>(126,104,94)</color>
     <costList>
       <BlocksSandstone>10</BlocksSandstone>
     </costList>
@@ -590,8 +580,8 @@
 
   <TerrainDef ParentName="Bombadier_TribalTilesA">
     <defName>TribalTilesGranite</defName>
-    <label>granite tribal tiles</label>
-	<color>(105,95,97)</color>
+    <label>granite tribal tile (A)</label>
+    <color>(105,95,97)</color>
     <costList>
       <BlocksGranite>10</BlocksGranite>
     </costList>
@@ -599,30 +589,31 @@
 
   <TerrainDef ParentName="Bombadier_TribalTilesA">
     <defName>TribalTilesLimestone</defName>
-    <label>limestone tribal tiles</label>
-	<color>(158,153,135)</color>
+    <label>limestone tribal tile (A)</label>
+    <color>(158,153,135)</color>
     <costList>
       <BlocksLimestone>10</BlocksLimestone>
     </costList>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_TribalTilesA">
     <defName>TribalTilesSlate</defName>
-    <label>slate tribal tiles</label>
-	<color>(100,100,100)</color>
+    <label>slate tribal tile (A)</label>
+    <color>(100,100,100)</color>
     <costList>
       <BlocksSlate>10</BlocksSlate>
     </costList>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_TribalTilesA">
     <defName>TribalTilesMarble</defName>
-    <label>marble tribal tiles</label>
-	<color>(132,135,132)</color>
+    <label>marble tribal tile (A)</label>
+    <color>(132,135,132)</color>
     <costList>
       <BlocksMarble>10</BlocksMarble>
     </costList>
   </TerrainDef>
+
   <!--
     <TerrainDef ParentName="Bombadier_TribalTilesA">
     <defName>TribalTilesTarclay</defName>
@@ -634,18 +625,16 @@
   </TerrainDef>
 -->
   <!-- Tribal B -->
-  
-    <TerrainDef Abstract="True" ParentName="Bombadier_TribalTilesA" Name="Bombadier_TribalTilesB">
-    <description>Intricately decorated stone tiles.</description>
+  <TerrainDef Abstract="True" ParentName="Bombadier_TribalTilesA" Name="Bombadier_TribalTilesB">
+    <description>Stone tiles adorned with intricate decorative patterns.</description>
     <texturePath>Terrain/Surfaces/TribalTilesB</texturePath>
     <designatorDropdown>Tribal_Tiles_B</designatorDropdown>
   </TerrainDef>
-  
-  
+
   <TerrainDef ParentName="Bombadier_TribalTilesB">
     <defName>TribalTilesBSandstone</defName>
-    <label>sandstone tribal tiles</label>
-	<color>(126,104,94)</color>
+    <label>sandstone tribal tile (B)</label>
+    <color>(126,104,94)</color>
     <costList>
       <BlocksSandstone>10</BlocksSandstone>
     </costList>
@@ -653,8 +642,8 @@
 
   <TerrainDef ParentName="Bombadier_TribalTilesB">
     <defName>TribalTilesBGranite</defName>
-    <label>granite tribal tiles</label>
-	<color>(105,95,97)</color>
+    <label>granite tribal tile (B)</label>
+    <color>(105,95,97)</color>
     <costList>
       <BlocksGranite>10</BlocksGranite>
     </costList>
@@ -662,30 +651,31 @@
 
   <TerrainDef ParentName="Bombadier_TribalTilesB">
     <defName>TribalTilesBLimestone</defName>
-    <label>limestone tribal tiles</label>
-	<color>(158,153,135)</color>
+    <label>limestone tribal tile (B)</label>
+    <color>(158,153,135)</color>
     <costList>
       <BlocksLimestone>10</BlocksLimestone>
     </costList>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_TribalTilesB">
     <defName>TribalTilesBSlate</defName>
-    <label>slate tribal tiles</label>
-	<color>(100,100,100)</color>
+    <label>slate tribal tile (B)</label>
+    <color>(100,100,100)</color>
     <costList>
       <BlocksSlate>10</BlocksSlate>
     </costList>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_TribalTilesB">
     <defName>TribalTilesBMarble</defName>
-    <label>marble tribal tiles</label>
-	<color>(132,135,132)</color>
+    <label>marble tribal tile (B)</label>
+    <color>(132,135,132)</color>
     <costList>
       <BlocksMarble>10</BlocksMarble>
     </costList>
   </TerrainDef>
+
   <!--
   <TerrainDef ParentName="Bombadier_TribalTilesB">
     <defName>TribalTilesBTarclay</defName>
@@ -697,68 +687,57 @@
   </TerrainDef>
 -->
   <!-- Tribal C -->
-  
-    <TerrainDef Abstract="True" ParentName="Bombadier_TribalTilesA" Name="Bombadier_TribalTilesC">
-    <description>Intricately decorated stone tiles.</description>
+  <TerrainDef Abstract="True" ParentName="Bombadier_TribalTilesA" Name="Bombadier_TribalTilesC">
+    <description>Stone tiles adorned with intricate decorative patterns.</description>
     <texturePath>Terrain/Surfaces/TribalTilesC</texturePath>
     <designatorDropdown>Tribal_Tiles_C</designatorDropdown>
   </TerrainDef>
-  
-  
+
   <TerrainDef ParentName="Bombadier_TribalTilesC">
     <defName>TribalTilesCSandstone</defName>
-    <label>sandstone tribal tiles</label>
-	<color>(126,104,94)</color>
-	<texturePath>Terrain/Surfaces/TribalTilesC</texturePath>
+    <label>sandstone tribal tile (C)</label>
+    <color>(126,104,94)</color>
     <costList>
       <BlocksSandstone>10</BlocksSandstone>
     </costList>
-	<designatorDropdown>Tribal_Tiles_C</designatorDropdown>
   </TerrainDef>
 
   <TerrainDef ParentName="Bombadier_TribalTilesC">
     <defName>TribalTilesCGranite</defName>
-    <label>granite tribal tiles</label>
-	<color>(105,95,97)</color>
-	<texturePath>Terrain/Surfaces/TribalTilesC</texturePath>
+    <label>granite tribal tile (C)</label>
+    <color>(105,95,97)</color>
     <costList>
       <BlocksGranite>10</BlocksGranite>
     </costList>
-	<designatorDropdown>Tribal_Tiles_C</designatorDropdown>
   </TerrainDef>
 
   <TerrainDef ParentName="Bombadier_TribalTilesC">
     <defName>TribalTilesCLimestone</defName>
-    <label>limestone tribal tiles</label>
-	<color>(158,153,135)</color>
-	<texturePath>Terrain/Surfaces/TribalTilesC</texturePath>
+    <label>limestone tribal tile (C)</label>
+    <color>(158,153,135)</color>
     <costList>
       <BlocksLimestone>10</BlocksLimestone>
     </costList>
-	<designatorDropdown>Tribal_Tiles_C</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_TribalTilesC">
     <defName>TribalTilesCSlate</defName>
-    <label>slate tribal tiles</label>
-	<color>(100,100,100)</color>
-	<texturePath>Terrain/Surfaces/TribalTilesC</texturePath>
+    <label>slate tribal tile (C)</label>
+    <color>(100,100,100)</color>
     <costList>
       <BlocksSlate>10</BlocksSlate>
     </costList>
-	<designatorDropdown>Tribal_Tiles_C</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_TribalTilesC">
     <defName>TribalTilesCMarble</defName>
-    <label>marble tribal tiles</label>
-	<color>(132,135,132)</color>
-	<texturePath>Terrain/Surfaces/TribalTilesC</texturePath>
+    <label>marble tribal tile (C)</label>
+    <color>(132,135,132)</color>
     <costList>
       <BlocksMarble>10</BlocksMarble>
     </costList>
-	<designatorDropdown>Tribal_Tiles_C</designatorDropdown>
   </TerrainDef>
+
   <!--
    <TerrainDef ParentName="Bombadier_TribalTilesC">
     <defName>TribalTilesCTarclay</defName>
@@ -770,10 +749,11 @@
   </TerrainDef>
   -->
   <!-- Carpets -->
-  
   <TerrainDef Name="Bombadier_CarpetBase" ParentName="FloorBase" Abstract="True">
     <texturePath>Terrain/Surfaces/Carpet</texturePath>
-    <researchPrerequisites><li>CarpetMaking</li></researchPrerequisites>
+    <researchPrerequisites>
+      <li>CarpetMaking</li>
+    </researchPrerequisites>
     <burnedDef>BurnedCarpet</burnedDef>
     <costList>
       <Cloth>7</Cloth>
@@ -785,9 +765,8 @@
       <WorkToBuild>800</WorkToBuild>
     </statBases>
   </TerrainDef>
-  
+
   <!-- Coloured Carpet -->
-  
   <!--
   
   <TerrainDef ParentName="Bombadier_CarpetBase">
@@ -827,16 +806,12 @@
   </TerrainDef>
   
   -->
-  
   <!-- Carpets -->
-	
-	<!-- Spacer Carpet -->
-	
-	
+  <!-- Spacer Carpet -->
   <TerrainTemplateDef>
     <defName>Bombadier_SpacerCarpet</defName>
     <label>spacer carpet ({0})</label>
-    <description>Soft carpet made from fibers dyed a single color. It's welcoming, cozy, and boosts the beauty of the room it's in. It's also quite flammable, and cleaning it is a laborious process.</description>
+    <description>Soft carpet made from fibers dyed a single color. Warm and inviting, it improves the beauty of a room, but it is highly flammable and takes considerable effort to clean.</description>
     <texturePath>Terrain/Surfaces/SpacerCarpet</texturePath>
     <researchPrerequisites>
       <li>CarpetMaking</li>
@@ -848,7 +823,7 @@
       <Cloth>35</Cloth>
     </costList>
     <tags>
-       <li>FineFloor</li>
+      <li>FineFloor</li>
     </tags>
     <statBases>
       <Beauty>4</Beauty>
@@ -858,9 +833,9 @@
     </statBases>
     <uiOrder>2100</uiOrder>
     <renderPrecedenceStart>200</renderPrecedenceStart>
-	<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
   </TerrainTemplateDef>
-  
+
   <!--
 	
 	 <TerrainDef Name="Bombadier_SpacerCarpetBase" ParentName="FloorBase" Abstract="True">
@@ -983,22 +958,19 @@
 	</TerrainDef>
 	
 	-->
-	
-	<!-- Tribal Carpets -->
-	
-	<!-- Base -->
-	
-	  <TerrainTemplateDef>
+  <!-- Tribal Carpets -->
+  <!-- Base -->
+  <TerrainTemplateDef>
     <defName>Bombadier_TribalCarpetA</defName>
-    <label>tribal carpet ({0})</label>
-    <description>Soft carpet made from fibers dyed a single color. It's welcoming, cozy, and boosts the beauty of the room it's in. It's also quite flammable, and cleaning it is a laborious process.</description>
+    <label>tribal carpet A ({0})</label>
+    <description>Soft carpet made from fibers dyed a single color. Warm and inviting, it improves the beauty of a room, but it is highly flammable and takes considerable effort to clean.</description>
     <texturePath>Terrain/Surfaces/TribalCarpet_A</texturePath>
     <researchPrerequisites>
       <li>CarpetMaking</li>
     </researchPrerequisites>
     <ignoreIllegalLabelCharacterConfigError>true</ignoreIllegalLabelCharacterConfigError>
     <burnedDef>BurnedCarpet</burnedDef>
-    <designatorDropdown>Floor_Carpet</designatorDropdown>
+    <designatorDropdown>TribalFloor_Carpet_A</designatorDropdown>
     <costList>
       <Cloth>17</Cloth>
     </costList>
@@ -1013,20 +985,20 @@
     </statBases>
     <uiOrder>2100</uiOrder>
     <renderPrecedenceStart>200</renderPrecedenceStart>
-	 <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
   </TerrainTemplateDef>
-  
-  	  <TerrainTemplateDef>
+
+  <TerrainTemplateDef>
     <defName>Bombadier_TribalCarpetB</defName>
-    <label>tribal carpet ({0})</label>
-    <description>Soft carpet made from fibers dyed a single color. It's welcoming, cozy, and boosts the beauty of the room it's in. It's also quite flammable, and cleaning it is a laborious process.</description>
+    <label>tribal carpet B ({0})</label>
+    <description>Soft carpet made from fibers dyed a single color. Warm and inviting, it improves the beauty of a room, but it is highly flammable and takes considerable effort to clean.</description>
     <texturePath>Terrain/Surfaces/TribalCarpet_B</texturePath>
     <researchPrerequisites>
       <li>CarpetMaking</li>
     </researchPrerequisites>
     <ignoreIllegalLabelCharacterConfigError>true</ignoreIllegalLabelCharacterConfigError>
     <burnedDef>BurnedCarpet</burnedDef>
-    <designatorDropdown>Floor_Carpet</designatorDropdown>
+    <designatorDropdown>TribalFloor_Carpet_B</designatorDropdown>
     <costList>
       <Cloth>17</Cloth>
     </costList>
@@ -1041,20 +1013,20 @@
     </statBases>
     <uiOrder>2100</uiOrder>
     <renderPrecedenceStart>200</renderPrecedenceStart>
-	 <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
   </TerrainTemplateDef>
-  
-    	  <TerrainTemplateDef>
+
+  <TerrainTemplateDef>
     <defName>Bombadier_TribalCarpetC</defName>
-    <label>tribal carpet ({0})</label>
-    <description>Soft carpet made from fibers dyed a single color. It's welcoming, cozy, and boosts the beauty of the room it's in. It's also quite flammable, and cleaning it is a laborious process.</description>
+    <label>tribal carpet C ({0})</label>
+    <description>Soft carpet made from fibers dyed a single color. Warm and inviting, it improves the beauty of a room, but it is highly flammable and takes considerable effort to clean.</description>
     <texturePath>Terrain/Surfaces/TribalCarpet_C</texturePath>
     <researchPrerequisites>
       <li>CarpetMaking</li>
     </researchPrerequisites>
     <ignoreIllegalLabelCharacterConfigError>true</ignoreIllegalLabelCharacterConfigError>
     <burnedDef>BurnedCarpet</burnedDef>
-    <designatorDropdown>Floor_Carpet</designatorDropdown>
+    <designatorDropdown>TribalFloor_Carpet_C</designatorDropdown>
     <costList>
       <Cloth>17</Cloth>
     </costList>
@@ -1069,9 +1041,9 @@
     </statBases>
     <uiOrder>2100</uiOrder>
     <renderPrecedenceStart>200</renderPrecedenceStart>
-	 <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
   </TerrainTemplateDef>
-  
+
   <!--
 
   <TerrainDef Name="Bombadier_TribalCarpetBase" ParentName="FloorBase" Abstract="True">
@@ -1225,13 +1197,11 @@
 	</TerrainDef>
 	
 	-->
-	
-	 <!-- ================= Art Deco Carpet ================= -->
-	 
-	   	  <TerrainTemplateDef>
+  <!-- ================= Art Deco Carpet ================= -->
+  <TerrainTemplateDef>
     <defName>Bombadier_ArtDecoCarpet</defName>
     <label>art deco carpet ({0})</label>
-    <description>Soft carpet made from fibers dyed a single color. It's welcoming, cozy, and boosts the beauty of the room it's in. It's also quite flammable, and cleaning it is a laborious process.</description>
+    <description>Soft carpet made from fibers dyed a single color. Warm and inviting, it improves the beauty of a room, but it is highly flammable and takes considerable effort to clean.</description>
     <texturePath>Terrain/Surfaces/ArtDecoCarpet_Light</texturePath>
     <researchPrerequisites>
       <li>CarpetMaking</li>
@@ -1253,9 +1223,9 @@
     </statBases>
     <uiOrder>2100</uiOrder>
     <renderPrecedenceStart>200</renderPrecedenceStart>
-	 <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
   </TerrainTemplateDef>
-  
+
   <!--
 
   <TerrainDef Name="Bombadier_ArtDecoCarpet" ParentName="FloorBase" Abstract="True">
@@ -1332,530 +1302,515 @@
 	</TerrainDef>
 	
 	-->
-  
   <!-- Misc Floors -->
-  
-	<!-- Astroturf & Astrorock -->
-	
-	<TerrainDef  ParentName="FloorBase">
-		<defName>Astroflora</defName>
-		<label>astroflora</label>
-		<renderPrecedence>250</renderPrecedence>
-		<description>Imitation grass and flowers for that maintenance-free natural look.</description>
-		<texturePath>Terrain/Surfaces/Astroturf</texturePath>
-		<edgeType>FadeRough</edgeType>
-		<burnedDef>BurnedAstroturf</burnedDef>
-		<!-- 
+  <!-- Astroturf & Astrorock -->
+  <TerrainDef ParentName="FloorBase">
+    <defName>Astroflora</defName>
+    <label>artificial grass and flowers</label>
+    <renderPrecedence>250</renderPrecedence>
+    <description>Artificial grass and flowers that offer a natural look without the need for maintenance.</description>
+    <texturePath>Terrain/Surfaces/Astroturf</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <burnedDef>BurnedAstroturf</burnedDef>
+    <!-- 
 		<color>(108,78,55)</color>
 		-->
-		<statBases>
-		<Beauty>2</Beauty>
-			<WorkToBuild>1000</WorkToBuild>
-			<Flammability>0.12</Flammability>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToBuild>1000</WorkToBuild>
+      <Flammability>0.12</Flammability>
     </statBases>
-		<costList>
-			<Cloth>6</Cloth>
-			<Steel>1</Steel>
-		</costList>
-		   <designatorDropdown>Floor_Misc</designatorDropdown>
-		<designationHotKey>Misc7</designationHotKey>
-	</TerrainDef>
-	
-		<TerrainDef  ParentName="FloorBase">
-		<defName>Astrorock</defName>
-		<label>astrorock</label>
-		<renderPrecedence>250</renderPrecedence>
-		<description>Smooth, metallic stones laid decoratively over astroturf. Makes an excellent decorative path or garden border.</description>
-		<texturePath>Terrain/Surfaces/Astrorock</texturePath>
-		<edgeType>FadeRough</edgeType>
-		<burnedDef>BurnedAstroturf</burnedDef>
-		<!-- 
+    <costList>
+      <Cloth>6</Cloth>
+      <Steel>1</Steel>
+    </costList>
+    <designatorDropdown>Floor_Misc</designatorDropdown>
+    <designationHotKey>Misc7</designationHotKey>
+  </TerrainDef>
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>Astrorock</defName>
+    <label>artificial rock path</label>
+    <renderPrecedence>250</renderPrecedence>
+    <description>Smooth metallic stones arranged over artificial turf. Ideal for decorative paths and garden borders.</description>
+    <texturePath>Terrain/Surfaces/Astrorock</texturePath>
+    <edgeType>FadeRough</edgeType>
+    <burnedDef>BurnedAstroturf</burnedDef>
+    <!-- 
 		<color>(108,78,55)</color>
 		-->
-		<statBases>
-		 <Beauty>2</Beauty>
-			<WorkToBuild>1000</WorkToBuild>
-			<Flammability>0.12</Flammability>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToBuild>1000</WorkToBuild>
+      <Flammability>0.12</Flammability>
     </statBases>
-		<costList>
-			<Cloth>4</Cloth>
-			<Steel>3</Steel>
-		</costList>
-		 <designatorDropdown>Floor_Misc</designatorDropdown>
-		<designationHotKey>Misc7</designationHotKey>
-	</TerrainDef>
-	
-	  <TerrainDef ParentName="BurnedFloorBase">
+    <costList>
+      <Cloth>4</Cloth>
+      <Steel>3</Steel>
+    </costList>
+    <designatorDropdown>Floor_Misc</designatorDropdown>
+    <designationHotKey>Misc7</designationHotKey>
+  </TerrainDef>
+
+  <TerrainDef ParentName="BurnedFloorBase">
     <defName>BurnedAstroturf</defName>
-    <label>burned astroflora</label>
+    <label>burned artificial turf</label>
     <renderPrecedence>201</renderPrecedence>
-    <description>Burned-out astroturf carpet.</description>
+    <description>The charred remains of an artificial turf carpet.</description>
     <texturePath>Terrain/Surfaces/BurnedAstroturf</texturePath>
-		<edgeType>FadeRough</edgeType>
-	</TerrainDef>
+    <edgeType>FadeRough</edgeType>
+  </TerrainDef>
 
   <!-- Concrete Flooring -->
-  
   <TerrainDef ParentName="FloorBase" Name="Bombadier_ConcreteFloorBase">
-		<defName>BloodyConcrete</defName>
-		<label>blood-stained concrete</label>
-		<color>(140,140,140)</color>
-		<description>Rough concrete with blood stains, imitated or otherwise. Adds to the aestetic of a butchering or torture room.</description>
-		<texturePath>Terrain/Surfaces/BloodyConcrete</texturePath>
-		<edgeType>Hard</edgeType>
-		<renderPrecedence>70</renderPrecedence>
-		<statBases>
-			<Beauty>-1</Beauty>
-			<WorkToBuild>100</WorkToBuild>
-		</statBases>
-		<costList>
-			<Steel>1</Steel>
-		</costList>
-		<designationHotKey>Misc6</designationHotKey>
+    <defName>BloodyConcrete</defName>
+    <label>blood-stained concrete</label>
+    <color>(140,140,140)</color>
+    <description>Rough concrete marked with bloodstains, real or otherwise. Adds a suitably grim atmosphere to a butcher's room or torture chamber.</description>
+    <texturePath>Terrain/Surfaces/BloodyConcrete</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>70</renderPrecedence>
+    <statBases>
+      <Beauty>-1</Beauty>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>1</Steel>
+    </costList>
+    <designationHotKey>Misc6</designationHotKey>
     <researchPrerequisites>
       <li>Stonecutting</li>
     </researchPrerequisites>
-	<designatorDropdown>Floor_Concrete</designatorDropdown>
-	</TerrainDef>
-  
+    <designatorDropdown>Floor_Concrete</designatorDropdown>
+  </TerrainDef>
+
   <TerrainDef ParentName="FloorBase" Name="Bombadier_PavedTileFloorBase">
-		<defName>BloodyPavedTile</defName>
-		<label>blood-stained paved tile</label>
-		<color>(140,140,140)</color>
-		<renderPrecedence>230</renderPrecedence>
-		<description>Paved Concrete tiles with added blood stains for that added horror feel.</description>
-		<texturePath>Terrain/Surfaces/BloodyPavedTile</texturePath>
-		<statBases>
-			<WorkToBuild>300</WorkToBuild>
-		</statBases>
-		<costList>
-			<Steel>2</Steel>
-		</costList>
-		<designationHotKey>Misc5</designationHotKey>
+    <defName>BloodyPavedTile</defName>
+    <label>blood-stained paved tile</label>
+    <color>(140,140,140)</color>
+    <renderPrecedence>230</renderPrecedence>
+    <description>Concrete tiles marked with bloodstains for a more unsettling appearance.</description>
+    <texturePath>Terrain/Surfaces/BloodyPavedTile</texturePath>
+    <statBases>
+      <WorkToBuild>300</WorkToBuild>
+    </statBases>
+    <costList>
+      <Steel>2</Steel>
+    </costList>
+    <designationHotKey>Misc5</designationHotKey>
     <researchPrerequisites>
       <li>Stonecutting</li>
     </researchPrerequisites>
-	<designatorDropdown>Floor_PavedTile</designatorDropdown>
-	</TerrainDef>
-  
-  	 <!-- Coloured Concrete -->
-	 
-	 <TerrainDef ParentName="Bombadier_ConcreteFloorBase" Name="Bombadier_ColouredConcreteBase">
-		<defName>WhiteConcrete</defName>
-		<label>white painted concrete</label>
-		<color>(244,237,218)</color>
-		<description>Rough, painted concrete. It is fast to walk on, easy to lay and can help with organising storage.</description>
-		<texturePath>Terrain/Surfaces/PaintedConcrete</texturePath>
-		<edgeType>Hard</edgeType>
-		<renderPrecedence>70</renderPrecedence>
-		<statBases>
-			<Beauty>-1</Beauty>
-			<WorkToBuild>100</WorkToBuild>
-		</statBases>
-		<designatorDropdown>PaintedConcrete</designatorDropdown>
-		<costList>
-			<Steel>1</Steel>
-		</costList>
-		<designationHotKey>Misc6</designationHotKey>
+    <designatorDropdown>Floor_PavedTile</designatorDropdown>
+  </TerrainDef>
+
+  <!-- Coloured Concrete -->
+  <TerrainDef ParentName="Bombadier_ConcreteFloorBase" Name="Bombadier_ColouredConcreteBase">
+    <defName>WhiteConcrete</defName>
+    <label>white painted concrete</label>
+    <color>(244,237,218)</color>
+    <description>Rough concrete coated with paint. Quick to lay, fast to walk on, and useful for organizing storage areas.</description>
+    <texturePath>Terrain/Surfaces/PaintedConcrete</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>70</renderPrecedence>
+    <statBases>
+      <Beauty>-1</Beauty>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <designatorDropdown>PaintedConcrete</designatorDropdown>
+    <costList>
+      <Steel>1</Steel>
+    </costList>
+    <designationHotKey>Misc6</designationHotKey>
     <researchPrerequisites>
       <li>Stonecutting</li>
     </researchPrerequisites>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_ColouredConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_ColouredConcreteBase">
     <defName>RedConcrete</defName>
     <label>red painted concrete</label>
     <color>(184,69,67)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_ColouredConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_ColouredConcreteBase">
     <defName>YellowConcrete</defName>
     <label>yellow painted concrete</label>
     <color>(255,192,90)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_ColouredConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_ColouredConcreteBase">
     <defName>OrangeConcrete</defName>
     <label>orange painted concrete</label>
     <color>(255,122,66)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_ColouredConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_ColouredConcreteBase">
     <defName>BlueConcrete</defName>
     <label>blue painted concrete</label>
     <color>(23,123,159)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_ColouredConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_ColouredConcreteBase">
     <defName>GreenConcrete</defName>
     <label>green painted concrete</label>
     <color>(151,152,107)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_ColouredConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_ColouredConcreteBase">
     <defName>BrownConcrete</defName>
     <label>brown painted concrete</label>
     <color>(165,136,105)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_ColouredConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_ColouredConcreteBase">
     <defName>BlackConcrete</defName>
     <label>black painted concrete</label>
     <color>(2,2,2)</color>
-	</TerrainDef>
-	
-	<!-- Hazard Concrete -->
-	
-	<TerrainDef ParentName="Bombadier_ConcreteFloorBase" Name="Bombadier_HazardConcreteBase">
-		<defName>WhiteHazardConcrete</defName>
-		<label>white hazard concrete</label>
-		<color>(244,237,218)</color>
-		<description>Rough concrete painted with hazard lines found through-out developed worlds. Great for marking off danger zones.</description>
-		<texturePath>Terrain/Surfaces/HazardConcrete</texturePath>
-		<edgeType>Hard</edgeType>
-		<renderPrecedence>70</renderPrecedence>
-		<statBases>
-			<Beauty>-1</Beauty>
-			<WorkToBuild>100</WorkToBuild>
-		</statBases>
-		<designatorDropdown>HazardConcrete</designatorDropdown>
-		<costList>
-			<Steel>1</Steel>
-		</costList>
-		<designationHotKey>Misc6</designationHotKey>
+  </TerrainDef>
+
+  <!-- Hazard Concrete -->
+  <TerrainDef ParentName="Bombadier_ConcreteFloorBase" Name="Bombadier_HazardConcreteBase">
+    <defName>WhiteHazardConcrete</defName>
+    <label>white hazard-striped concrete</label>
+    <color>(244,237,218)</color>
+    <description>Rough concrete marked with hazard stripes, commonly found on developed worlds. Useful for marking dangerous areas.</description>
+    <texturePath>Terrain/Surfaces/HazardConcrete</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>70</renderPrecedence>
+    <statBases>
+      <Beauty>-1</Beauty>
+      <WorkToBuild>100</WorkToBuild>
+    </statBases>
+    <designatorDropdown>HazardConcrete</designatorDropdown>
+    <costList>
+      <Steel>1</Steel>
+    </costList>
+    <designationHotKey>Misc6</designationHotKey>
     <researchPrerequisites>
       <li>Stonecutting</li>
     </researchPrerequisites>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_HazardConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_HazardConcreteBase">
     <defName>RedHazardConcrete</defName>
-    <label>red hazard concrete</label>
+    <label>red hazard-striped concrete</label>
     <color>(184,69,67)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_HazardConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_HazardConcreteBase">
     <defName>YellowHazardConcrete</defName>
-    <label>yellow hazard concrete</label>
+    <label>yellow hazard-striped concrete</label>
     <color>(255,192,90)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_HazardConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_HazardConcreteBase">
     <defName>OrangeHazardConcrete</defName>
-    <label>orange hazard concrete</label>
+    <label>orange hazard-striped concrete</label>
     <color>(255,122,66)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_HazardConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_HazardConcreteBase">
     <defName>BlueHazardConcrete</defName>
-    <label>blue hazard concrete</label>
+    <label>blue hazard-striped concrete</label>
     <color>(23,123,159)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_HazardConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_HazardConcreteBase">
     <defName>GreenHazardConcrete</defName>
-    <label>green hazard concrete</label>
+    <label>green hazard-striped concrete</label>
     <color>(151,152,107)</color>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="Bombadier_HazardConcreteBase">
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_HazardConcreteBase">
     <defName>BrownHazardConcrete</defName>
-    <label>brown hazard concrete</label>
+    <label>brown hazard-striped concrete</label>
     <color>(165,136,105)</color>
-	</TerrainDef>
-	
- <!-- Woody Floors -->
- 
- <!-- Vanilla Wood Floors -->
- 
- <TerrainDef  ParentName="FloorBase" Name="Bombadier_BrownWoodFloorBase" Abstract="True" >
-		<renderPrecedence>250</renderPrecedence>
-		<color>(108,78,55)</color>
-		<statBases>
-			<WorkToBuild>85</WorkToBuild>
-			<Flammability>0.22</Flammability>
+  </TerrainDef>
+
+  <!-- Woody Floors -->
+  <!-- Vanilla Wood Floors -->
+  <TerrainDef ParentName="FloorBase" Name="Bombadier_BrownWoodFloorBase" Abstract="True">
+    <renderPrecedence>250</renderPrecedence>
+    <color>(108,78,55)</color>
+    <statBases>
+      <WorkToBuild>85</WorkToBuild>
+      <Flammability>0.22</Flammability>
     </statBases>
-		<costList>
-			<WoodLog>3</WoodLog>
-		</costList>
-		<constructEffect>ConstructWood</constructEffect>
-		<designationHotKey>Misc7</designationHotKey>
-	</TerrainDef>
-	
-	  <TerrainDef ParentName="Bombadier_BrownWoodFloorBase">
-		<defName>CrossWoodFloor</defName>
-		<label>cross wood floor</label>
-		<description>Crossed wood flooring creates a bouncy, warm and durable surface to live and walk on.</description>
-		<texturePath>Terrain/Surfaces/CrossWoodFloor</texturePath>
-		<burnedDef>BurnedCrossWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodCross</designatorDropdown>
+    <costList>
+      <WoodLog>3</WoodLog>
+    </costList>
+    <constructEffect>ConstructWood</constructEffect>
+    <designationHotKey>Misc7</designationHotKey>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_BrownWoodFloorBase">
-		<defName>MosaicWoodFloor</defName>
-		<label>mosaic wood floor</label>
-			<description>Mosaic wood flooring has a decorative, elegant look to it while remaining durable and quick to lay.</description>
-		<texturePath>Terrain/Surfaces/MosaicWoodFloor</texturePath>
-		<burnedDef>BurnedMosaicWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodMosaic</designatorDropdown>
-		<tags>
+    <defName>CrossWoodFloor</defName>
+    <label>cross-pattern wood floor</label>
+    <description>Wood planks laid in a cross pattern, creating a warm, durable surface with a little spring underfoot.</description>
+    <texturePath>Terrain/Surfaces/CrossWoodFloor</texturePath>
+    <burnedDef>BurnedCrossWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodCross</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_BrownWoodFloorBase">
+    <defName>MosaicWoodFloor</defName>
+    <label>mosaic wood floor</label>
+    <description>Decorative wood flooring arranged in a mosaic pattern. Elegant, durable, and quick to lay.</description>
+    <texturePath>Terrain/Surfaces/MosaicWoodFloor</texturePath>
+    <burnedDef>BurnedMosaicWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodMosaic</designatorDropdown>
+    <tags>
       <li>FineFloor</li>
     </tags>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_BrownWoodFloorBase">
-		<defName>OrnateWoodFloor</defName>
-		<label>ornate wood floor</label>
-		<description>Ornate wood flooring provides a rich, extravagent finish while remaining practical and hard-wearing.</description>
-		<texturePath>Terrain/Surfaces/OrnateWoodFloor</texturePath>
-		<burnedDef>BurnedOrnateWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodOrnate</designatorDropdown>
-		<tags>
+    <defName>OrnateWoodFloor</defName>
+    <label>ornate wood floor</label>
+    <description>Elaborately patterned wood flooring with a luxurious finish. Practical and hard-wearing despite its ornate appearance.</description>
+    <texturePath>Terrain/Surfaces/OrnateWoodFloor</texturePath>
+    <burnedDef>BurnedOrnateWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodOrnate</designatorDropdown>
+    <tags>
       <li>FineFloor</li>
     </tags>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_BrownWoodFloorBase">
-		<defName>SpacerWoodFloor</defName>
-		<label>spacer wood floor</label>
-		<description>Spacer-age wooden flooring combines the sleek, clean lines of future design with the warmth and charm of polished wood.</description>
-		<texturePath>Terrain/Surfaces/SpacerWoodFloor</texturePath>
-		<burnedDef>BurnedSpacerWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodSpacer</designatorDropdown>
-		<tags>
+    <defName>SpacerWoodFloor</defName>
+    <label>spacer wood floor</label>
+    <description>Spacer-era wood flooring that combines sleek futuristic lines with the warmth and charm of polished wood.</description>
+    <texturePath>Terrain/Surfaces/SpacerWoodFloor</texturePath>
+    <burnedDef>BurnedSpacerWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodSpacer</designatorDropdown>
+    <tags>
       <li>FineFloor</li>
     </tags>
   </TerrainDef>
-  
-  
- 
- <!-- Dark Wood Floors -->
- 
- <TerrainDef  ParentName="FloorBase" Name="Bombadier_DarkWoodFloorBase" Abstract="True" >
-		<renderPrecedence>250</renderPrecedence>
-		<color>(75,39,17)</color>
-		<statBases>
-			<WorkToBuild>85</WorkToBuild>
-			<Flammability>0.22</Flammability>
+
+  <!-- Dark Wood Floors -->
+  <TerrainDef ParentName="FloorBase" Name="Bombadier_DarkWoodFloorBase" Abstract="True">
+    <renderPrecedence>250</renderPrecedence>
+    <color>(75,39,17)</color>
+    <statBases>
+      <WorkToBuild>85</WorkToBuild>
+      <Flammability>0.22</Flammability>
     </statBases>
-		<costList>
-			<WoodLog>3</WoodLog>
-		</costList>
-		<constructEffect>ConstructWood</constructEffect>
-		<designationHotKey>Misc7</designationHotKey>
-	</TerrainDef>
-	
-	 <TerrainDef  ParentName="Bombadier_DarkWoodFloorBase">
-		<defName>DarkWoodPlankFloor</defName>
-		<label>dark wood floor</label>
-		<description>Wood plank flooring for that warm, homey feeling. While it is quick to lay, it is also very flammable.</description>
-		<texturePath>Terrain/Surfaces/WoodFloor</texturePath>
-		<burnedDef>BurnedWoodPlankFloor</burnedDef>
-		<designatorDropdown>Floor_WoodPlank</designatorDropdown>
-	</TerrainDef>
-	
-	  <TerrainDef ParentName="Bombadier_DarkWoodFloorBase">
-		<defName>DarkCrossWoodFloor</defName>
-		<label>dark cross wood floor</label>
-		<description>Crossed wood flooring creates a bouncy, warm and durable surface to live and walk on.</description>
-		<texturePath>Terrain/Surfaces/CrossWoodFloor</texturePath>
-		<burnedDef>BurnedCrossWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodCross</designatorDropdown>
+    <costList>
+      <WoodLog>3</WoodLog>
+    </costList>
+    <constructEffect>ConstructWood</constructEffect>
+    <designationHotKey>Misc7</designationHotKey>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_DarkWoodFloorBase">
-		<defName>DarkMosaicWoodFloor</defName>
-		<label>dark mosaic wood floor</label>
-			<description>Mosaic wood flooring has a decorative, elegant look to it while remaining durable and quick to lay.</description>
-		<texturePath>Terrain/Surfaces/MosaicWoodFloor</texturePath>
-		<burnedDef>BurnedMosaicWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodMosaic</designatorDropdown>
+    <defName>DarkWoodPlankFloor</defName>
+    <label>dark wood floor</label>
+    <description>Wood plank flooring that gives a room a warm, homey feel. Quick to lay, but highly flammable.</description>
+    <texturePath>Terrain/Surfaces/WoodFloor</texturePath>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <designatorDropdown>Floor_WoodPlank</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_DarkWoodFloorBase">
-		<defName>DarkOrnateWoodFloor</defName>
-		<label>dark ornate wood floor</label>
-		<description>Ornate wood flooring provides a rich, extravagent finish while remaining practical and hard-wearing.</description>
-		<texturePath>Terrain/Surfaces/OrnateWoodFloor</texturePath>
-		<burnedDef>BurnedOrnateWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodOrnate</designatorDropdown>
+    <defName>DarkCrossWoodFloor</defName>
+    <label>dark cross-pattern wood floor</label>
+    <description>Wood planks laid in a cross pattern, creating a warm, durable surface with a little spring underfoot.</description>
+    <texturePath>Terrain/Surfaces/CrossWoodFloor</texturePath>
+    <burnedDef>BurnedCrossWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodCross</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_DarkWoodFloorBase">
-		<defName>DarkSpacerWoodFloor</defName>
-		<label>dark spacer wood floor</label>
-		<description>Spacer-age wooden flooring combines the sleek, clean lines of future design with the warmth and charm of polished wood.</description>
-		<texturePath>Terrain/Surfaces/SpacerWoodFloor</texturePath>
-		<burnedDef>BurnedSpacerWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodSpacer</designatorDropdown>
+    <defName>DarkMosaicWoodFloor</defName>
+    <label>dark mosaic wood floor</label>
+    <description>Decorative wood flooring arranged in a mosaic pattern. Elegant, durable, and quick to lay.</description>
+    <texturePath>Terrain/Surfaces/MosaicWoodFloor</texturePath>
+    <burnedDef>BurnedMosaicWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodMosaic</designatorDropdown>
   </TerrainDef>
-  
+
+  <TerrainDef ParentName="Bombadier_DarkWoodFloorBase">
+    <defName>DarkOrnateWoodFloor</defName>
+    <label>dark ornate wood floor</label>
+    <description>Elaborately patterned wood flooring with a luxurious finish. Practical and hard-wearing despite its ornate appearance.</description>
+    <texturePath>Terrain/Surfaces/OrnateWoodFloor</texturePath>
+    <burnedDef>BurnedOrnateWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodOrnate</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_DarkWoodFloorBase">
+    <defName>DarkSpacerWoodFloor</defName>
+    <label>dark spacer wood floor</label>
+    <description>Spacer-era wood flooring that combines sleek futuristic lines with the warmth and charm of polished wood.</description>
+    <texturePath>Terrain/Surfaces/SpacerWoodFloor</texturePath>
+    <burnedDef>BurnedSpacerWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodSpacer</designatorDropdown>
+  </TerrainDef>
+
   <!-- Natural Wood Floors -->
- 
- <TerrainDef  ParentName="FloorBase" Name="Bombadier_NaturalWoodFloorBase" Abstract="True" >
-		<renderPrecedence>250</renderPrecedence>
-		<color>(178,146,95)</color>
-		<statBases>
-			<WorkToBuild>85</WorkToBuild>
-			<Flammability>0.22</Flammability>
+  <TerrainDef ParentName="FloorBase" Name="Bombadier_NaturalWoodFloorBase" Abstract="True">
+    <renderPrecedence>250</renderPrecedence>
+    <color>(178,146,95)</color>
+    <statBases>
+      <WorkToBuild>85</WorkToBuild>
+      <Flammability>0.22</Flammability>
     </statBases>
-		<costList>
-			<WoodLog>3</WoodLog>
-		</costList>
-		<constructEffect>ConstructWood</constructEffect>
-		<designationHotKey>Misc7</designationHotKey>
-	</TerrainDef>
-	
-	 <TerrainDef  ParentName="Bombadier_NaturalWoodFloorBase">
-		<defName>NaturalWoodPlankFloor</defName>
-		<label>natural wood floor</label>
-		<description>Wood plank flooring for that warm, homey feeling. While it is quick to lay, it is also very flammable.</description>
-		<texturePath>Terrain/Surfaces/WoodFloor</texturePath>
-		<burnedDef>BurnedWoodPlankFloor</burnedDef>
-		<designatorDropdown>Floor_WoodPlank</designatorDropdown>
-	</TerrainDef>
-	
-	  <TerrainDef ParentName="Bombadier_NaturalWoodFloorBase">
-		<defName>NaturalCrossWoodFloor</defName>
-		<label>natural cross wood floor</label>
-		<description>Crossed wood flooring creates a bouncy, warm and durable surface to live and walk on.</description>
-		<texturePath>Terrain/Surfaces/CrossWoodFloor</texturePath>
-		<burnedDef>BurnedCrossWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodCross</designatorDropdown>
+    <costList>
+      <WoodLog>3</WoodLog>
+    </costList>
+    <constructEffect>ConstructWood</constructEffect>
+    <designationHotKey>Misc7</designationHotKey>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_NaturalWoodFloorBase">
-		<defName>NaturalMosaicWoodFloor</defName>
-		<label>natural mosaic wood floor</label>
-			<description>Mosaic wood flooring has a decorative, elegant look to it while remaining durable and quick to lay.</description>
-		<texturePath>Terrain/Surfaces/MosaicWoodFloor</texturePath>
-		<burnedDef>BurnedMosaicWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodMosaic</designatorDropdown>
+    <defName>NaturalWoodPlankFloor</defName>
+    <label>natural wood floor</label>
+    <description>Wood plank flooring that gives a room a warm, homey feel. Quick to lay, but highly flammable.</description>
+    <texturePath>Terrain/Surfaces/WoodFloor</texturePath>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <designatorDropdown>Floor_WoodPlank</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_NaturalWoodFloorBase">
-		<defName>NaturalOrnateWoodFloor</defName>
-		<label>natural ornate wood floor</label>
-		<description>Ornate wood flooring provides a rich, extravagent finish while remaining practical and hard-wearing.</description>
-		<texturePath>Terrain/Surfaces/OrnateWoodFloor</texturePath>
-		<burnedDef>BurnedOrnateWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodOrnate</designatorDropdown>
+    <defName>NaturalCrossWoodFloor</defName>
+    <label>natural cross-pattern wood floor</label>
+    <description>Wood planks laid in a cross pattern, creating a warm, durable surface with a little spring underfoot.</description>
+    <texturePath>Terrain/Surfaces/CrossWoodFloor</texturePath>
+    <burnedDef>BurnedCrossWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodCross</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_NaturalWoodFloorBase">
-		<defName>NaturalSpacerWoodFloor</defName>
-		<label>natural spacer wood floor</label>
-		<description>Spacer-age wooden flooring combines the sleek, clean lines of future design with the warmth and charm of polished wood.</description>
-		<texturePath>Terrain/Surfaces/SpacerWoodFloor</texturePath>
-		<burnedDef>BurnedSpacerWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodSpacer</designatorDropdown>
+    <defName>NaturalMosaicWoodFloor</defName>
+    <label>natural mosaic wood floor</label>
+    <description>Decorative wood flooring arranged in a mosaic pattern. Elegant, durable, and quick to lay.</description>
+    <texturePath>Terrain/Surfaces/MosaicWoodFloor</texturePath>
+    <burnedDef>BurnedMosaicWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodMosaic</designatorDropdown>
   </TerrainDef>
-  
+
+  <TerrainDef ParentName="Bombadier_NaturalWoodFloorBase">
+    <defName>NaturalOrnateWoodFloor</defName>
+    <label>natural ornate wood floor</label>
+    <description>Elaborately patterned wood flooring with a luxurious finish. Practical and hard-wearing despite its ornate appearance.</description>
+    <texturePath>Terrain/Surfaces/OrnateWoodFloor</texturePath>
+    <burnedDef>BurnedOrnateWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodOrnate</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_NaturalWoodFloorBase">
+    <defName>NaturalSpacerWoodFloor</defName>
+    <label>natural spacer wood floor</label>
+    <description>Spacer-era wood flooring that combines sleek futuristic lines with the warmth and charm of polished wood.</description>
+    <texturePath>Terrain/Surfaces/SpacerWoodFloor</texturePath>
+    <burnedDef>BurnedSpacerWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodSpacer</designatorDropdown>
+  </TerrainDef>
+
   <!-- Antique Wood Floors -->
- 
- <TerrainDef  ParentName="FloorBase" Name="Bombadier_AntiqueWoodFloorBase" Abstract="True" >
-		<renderPrecedence>250</renderPrecedence>
-			<color>(72,46,21)</color>
-		<statBases>
-			<WorkToBuild>85</WorkToBuild>
-			<Flammability>0.22</Flammability>
+  <TerrainDef ParentName="FloorBase" Name="Bombadier_AntiqueWoodFloorBase" Abstract="True">
+    <renderPrecedence>250</renderPrecedence>
+    <color>(72,46,21)</color>
+    <statBases>
+      <WorkToBuild>85</WorkToBuild>
+      <Flammability>0.22</Flammability>
     </statBases>
-		<costList>
-			<WoodLog>3</WoodLog>
-		</costList>
-		<constructEffect>ConstructWood</constructEffect>
-		<designationHotKey>Misc7</designationHotKey>
-	</TerrainDef>
-	
-	 <TerrainDef  ParentName="Bombadier_AntiqueWoodFloorBase">
-		<defName>AntiqueWoodPlankFloor</defName>
-		<label>antique wood floor</label>
-		<description>Wood plank flooring for that warm, homey feeling. While it is quick to lay, it is also very flammable.</description>
-		<texturePath>Terrain/Surfaces/WoodFloor</texturePath>
-		<burnedDef>BurnedWoodPlankFloor</burnedDef>
-		<designatorDropdown>Floor_WoodPlank</designatorDropdown>
-	</TerrainDef>
-	
-	  <TerrainDef ParentName="Bombadier_AntiqueWoodFloorBase">
-		<defName>AntiqueCrossWoodFloor</defName>
-		<label>antique cross wood floor</label>
-		<description>Crossed wood flooring creates a bouncy, warm and durable surface to live and walk on.</description>
-		<texturePath>Terrain/Surfaces/CrossWoodFloor</texturePath>
-		<burnedDef>BurnedCrossWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodCross</designatorDropdown>
+    <costList>
+      <WoodLog>3</WoodLog>
+    </costList>
+    <constructEffect>ConstructWood</constructEffect>
+    <designationHotKey>Misc7</designationHotKey>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_AntiqueWoodFloorBase">
-		<defName>AntiqueMosaicWoodFloor</defName>
-		<label>antique mosaic wood floor</label>
-			<description>Mosaic wood flooring has a decorative, elegant look to it while remaining durable and quick to lay.</description>
-		<texturePath>Terrain/Surfaces/MosaicWoodFloor</texturePath>
-		<burnedDef>BurnedMosaicWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodMosaic</designatorDropdown>
+    <defName>AntiqueWoodPlankFloor</defName>
+    <label>antique wood floor</label>
+    <description>Wood plank flooring that gives a room a warm, homey feel. Quick to lay, but highly flammable.</description>
+    <texturePath>Terrain/Surfaces/WoodFloor</texturePath>
+    <burnedDef>BurnedWoodPlankFloor</burnedDef>
+    <designatorDropdown>Floor_WoodPlank</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_AntiqueWoodFloorBase">
-		<defName>AntiqueOrnateWoodFloor</defName>
-		<label>antique ornate wood floor</label>
-		<description>Ornate wood flooring provides a rich, extravagent finish while remaining practical and hard-wearing.</description>
-		<texturePath>Terrain/Surfaces/OrnateWoodFloor</texturePath>
-		<burnedDef>BurnedOrnateWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodOrnate</designatorDropdown>
+    <defName>AntiqueCrossWoodFloor</defName>
+    <label>antique cross-pattern wood floor</label>
+    <description>Wood planks laid in a cross pattern, creating a warm, durable surface with a little spring underfoot.</description>
+    <texturePath>Terrain/Surfaces/CrossWoodFloor</texturePath>
+    <burnedDef>BurnedCrossWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodCross</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_AntiqueWoodFloorBase">
-		<defName>AntiqueSpacerWoodFloor</defName>
-		<label>antique spacer wood floor</label>
-		<description>Spacer-age wooden flooring combines the sleek, clean lines of future design with the warmth and charm of polished wood.</description>
-		<texturePath>Terrain/Surfaces/SpacerWoodFloor</texturePath>
-		<burnedDef>BurnedSpacerWoodFloor</burnedDef>
-		<designatorDropdown>Floor_WoodSpacer</designatorDropdown>
+    <defName>AntiqueMosaicWoodFloor</defName>
+    <label>antique mosaic wood floor</label>
+    <description>Decorative wood flooring arranged in a mosaic pattern. Elegant, durable, and quick to lay.</description>
+    <texturePath>Terrain/Surfaces/MosaicWoodFloor</texturePath>
+    <burnedDef>BurnedMosaicWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodMosaic</designatorDropdown>
   </TerrainDef>
-  
-  
-	<TerrainDef ParentName="BurnedFloorBase">
+
+  <TerrainDef ParentName="Bombadier_AntiqueWoodFloorBase">
+    <defName>AntiqueOrnateWoodFloor</defName>
+    <label>antique ornate wood floor</label>
+    <description>Elaborately patterned wood flooring with a luxurious finish. Practical and hard-wearing despite its ornate appearance.</description>
+    <texturePath>Terrain/Surfaces/OrnateWoodFloor</texturePath>
+    <burnedDef>BurnedOrnateWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodOrnate</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_AntiqueWoodFloorBase">
+    <defName>AntiqueSpacerWoodFloor</defName>
+    <label>antique spacer wood floor</label>
+    <description>Spacer-era wood flooring that combines sleek futuristic lines with the warmth and charm of polished wood.</description>
+    <texturePath>Terrain/Surfaces/SpacerWoodFloor</texturePath>
+    <burnedDef>BurnedSpacerWoodFloor</burnedDef>
+    <designatorDropdown>Floor_WoodSpacer</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="BurnedFloorBase">
     <defName>BurnedCrossWoodFloor</defName>
-    <label>burned cross wood floor</label>
+    <label>burned cross-pattern wood floor</label>
     <renderPrecedence>251</renderPrecedence>
-    <description>Burned-out cross wood floor.</description>
+    <description>The charred remains of a cross-pattern wood floor.</description>
     <texturePath>Terrain/Surfaces/BurnedCrossWoodFloor</texturePath>
-		<edgeType>FadeRough</edgeType>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="BurnedFloorBase">
+    <edgeType>FadeRough</edgeType>
+  </TerrainDef>
+
+  <TerrainDef ParentName="BurnedFloorBase">
     <defName>BurnedMosaicWoodFloor</defName>
     <label>burned mosaic wood floor</label>
     <renderPrecedence>251</renderPrecedence>
-    <description>Burned-out mosaic wood floor.</description>
+    <description>The charred remains of a mosaic wood floor.</description>
     <texturePath>Terrain/Surfaces/BurnedMosaicWoodFloor</texturePath>
-		<edgeType>FadeRough</edgeType>
-	</TerrainDef>
-	
-	<TerrainDef ParentName="BurnedFloorBase">
+    <edgeType>FadeRough</edgeType>
+  </TerrainDef>
+
+  <TerrainDef ParentName="BurnedFloorBase">
     <defName>BurnedOrnateWoodFloor</defName>
     <label>burned ornate wood floor</label>
     <renderPrecedence>251</renderPrecedence>
-    <description>Burned-out ornate wood floor.</description>
+    <description>The charred remains of a ornate wood floor.</description>
     <texturePath>Terrain/Surfaces/BurnedOrnateWoodFloor</texturePath>
-		<edgeType>FadeRough</edgeType>
-	</TerrainDef>
-  
-	<TerrainDef ParentName="BurnedFloorBase">
+    <edgeType>FadeRough</edgeType>
+  </TerrainDef>
+
+  <TerrainDef ParentName="BurnedFloorBase">
     <defName>BurnedSpacerWoodFloor</defName>
     <label>burned spacer wood floor</label>
     <renderPrecedence>251</renderPrecedence>
-    <description>Burned-out spacer wood floor.</description>
+    <description>The charred remains of a spacer wood floor.</description>
     <texturePath>Terrain/Surfaces/BurnedSpacerWoodFloor</texturePath>
-		<edgeType>FadeRough</edgeType>
-	</TerrainDef>
- 
+    <edgeType>FadeRough</edgeType>
+  </TerrainDef>
+
   <!-- Metal Tiles -->
-  
-   <TerrainDef ParentName="FloorBase" Name="Bombadier_RustyTileBase">
+  <TerrainDef ParentName="FloorBase" Name="Bombadier_RustyTileBase">
     <defName>RustyTile</defName>
     <label>rusty steel tile</label>
     <renderPrecedence>240</renderPrecedence>
-    <description>Rusty steel tiles for that factory look.</description>
+    <description>Rusted steel tiles that give a room an industrial appearance.</description>
     <texturePath>Terrain/Surfaces/RustyMetalTile</texturePath>
     <statBases>
       <WorkToBuild>400</WorkToBuild>
@@ -1869,79 +1824,78 @@
     <researchPrerequisites>
       <li>Smithing</li>
     </researchPrerequisites>
-	<designatorDropdown>Floor_Rusty</designatorDropdown>
+    <designatorDropdown>Floor_Rusty</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_RustyTileBase">
-		<defName>BloodyRustyTile</defName>
-		<label>Bloody steel tile</label>
-		 <description>rusty blood-stained steel tiles, easy to clean, but still ugly... and a little creepy.</description>
-		<texturePath>Terrain/Surfaces/BloodyMetalTile</texturePath>
+    <defName>BloodyRustyTile</defName>
+    <label>blood-stained steel tile</label>
+    <description>Rusted steel tiles stained with blood. Easy to clean, but still ugly and a little unsettling.</description>
+    <texturePath>Terrain/Surfaces/BloodyMetalTile</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_RustyTileBase">
-		<defName>RustySheetTile</defName>
-		<label>rusty sheet tile</label>
-		 <description>Quick-laying metal sheets, easy clean and durable.</description>
-		<texturePath>Terrain/Surfaces/RustySheetTile</texturePath>
+    <defName>RustySheetTile</defName>
+    <label>rusty sheet tile</label>
+    <description>Metal sheets that are quick to lay, easy to clean, and durable.</description>
+    <texturePath>Terrain/Surfaces/RustySheetTile</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_RustyTileBase">
-		<defName>BloodySheetTile</defName>
-		<label>bloody sheet tile</label>
-		 <description>blood-stained quick-laying metal sheets, easy clean and durable.</description>
-		<texturePath>Terrain/Surfaces/BloodySheetTile</texturePath>
+    <defName>BloodySheetTile</defName>
+    <label>blood-stained sheet tile</label>
+    <description>Blood-stained metal sheets that are quick to lay, easy to clean, and durable.</description>
+    <texturePath>Terrain/Surfaces/BloodySheetTile</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_RustyTileBase">
-		<defName>RustyPanelTile</defName>
-		<label>rusty panel tile</label>
-		 <description>Quick-laying metal panels, easy clean and durable.</description>
-		<texturePath>Terrain/Surfaces/RustyPanelTile</texturePath>
+    <defName>RustyPanelTile</defName>
+    <label>rusty panel tile</label>
+    <description>Metal panels that are quick to lay, easy to clean, and durable.</description>
+    <texturePath>Terrain/Surfaces/RustyPanelTile</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_RustyTileBase">
-		<defName>BloodyPanelTile</defName>
-		<label>bloody panel tile</label>
-		 <description>blood-stained quick-laying metal panels, easy clean and durable.</description>
-		<texturePath>Terrain/Surfaces/BloodyPanelTile</texturePath>
+    <defName>BloodyPanelTile</defName>
+    <label>blood-stained panel tile</label>
+    <description>Blood-stained metal panels that are quick to lay, easy to clean, and durable.</description>
+    <texturePath>Terrain/Surfaces/BloodyPanelTile</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_RustyTileBase">
-		<defName>RustyColonyTile</defName>
-		<label>rusty colony tile</label>
-		 <description>practical colony flooring, rusted with exposure to the elements.</description>
-		<texturePath>Terrain/Surfaces/RustyColonyTile</texturePath>
+    <defName>RustyColonyTile</defName>
+    <label>rusty colony tile</label>
+    <description>Practical colony flooring, rusted from exposure to the elements.</description>
+    <texturePath>Terrain/Surfaces/RustyColonyTile</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_RustyTileBase">
-		<defName>RustyCargoTile</defName>
-		<label>rusty cargo tile</label>
-		 <description>practical station flooring, rusted with exposure to the elements.</description>
-		<texturePath>Terrain/Surfaces/RustyCargoTile</texturePath>
+    <defName>RustyCargoTile</defName>
+    <label>rusty cargo tile</label>
+    <description>Practical space station flooring, rusted from exposure to the elements.</description>
+    <texturePath>Terrain/Surfaces/RustyCargoTile</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_RustyTileBase">
-		<defName>RustyMetalGrid</defName>
-		<label>rusty metal grid</label>
-		 <description>practical colony flooring, rusted with exposure to the elements.</description>
-		<texturePath>Terrain/Surfaces/BloodyMetalGrid</texturePath>
+    <defName>RustyMetalGrid</defName>
+    <label>rusty metal grid</label>
+    <description>Practical colony flooring made of metal grating, rusted from exposure to the elements.</description>
+    <texturePath>Terrain/Surfaces/RustyMetalGrid</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_RustyTileBase">
-		<defName>BloodyMetalGrid</defName>
-		<label>bloody metal grid</label>
-		 <description>practical station flooring, rusted with exposure to the elements.</description>
-		<texturePath>Terrain/Surfaces/BloodyMetalGrid</texturePath>
+    <defName>BloodyMetalGrid</defName>
+    <label>blood-stained metal grid</label>
+    <description>Practical space station flooring made of metal grating, rusted from exposure to the elements and stained with blood.</description>
+    <texturePath>Terrain/Surfaces/BloodyMetalGrid</texturePath>
   </TerrainDef>
-  
+
   <!-- Sterile Tiles -->
-  
-    <TerrainDef ParentName="FloorBase" Name="Bombadier_SterileTileBase">
+  <TerrainDef ParentName="FloorBase" Name="Bombadier_SterileTileBase">
     <defName>SterileSheetTile</defName>
     <label>sterile sheet tile</label>
     <renderPrecedence>243</renderPrecedence>
-    <description>sterile metal sheet.</description>
+    <description>Sterile flooring made of metal sheets.</description>
     <texturePath>Terrain/Surfaces/SterileSheetTile</texturePath>
     <color>(0.71, 0.71, 0.71)</color>
     <statBases>
@@ -1958,26 +1912,25 @@
     <researchPrerequisites>
       <li>SterileMaterials</li>
     </researchPrerequisites>
-	<designatorDropdown>Floor_Sterile</designatorDropdown>
+    <designatorDropdown>Floor_Sterile</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_SterileTileBase">
-		<defName>BloodySterileTile</defName>
-		<label>bloody sheet tile</label>
-		 <description>blood-stained sterile metal sheet.</description>
-		<texturePath>Terrain/Surfaces/BloodySterileTile</texturePath>
+    <defName>BloodySterileTile</defName>
+    <label>blood-stained sterile sheet tile</label>
+    <description>Sterile metal sheet flooring marked with bloodstains.</description>
+    <texturePath>Terrain/Surfaces/BloodySterileTile</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_SterileTileBase">
-		<defName>SterileGrid</defName>
-		<label>sterile grid</label>
-		 <description>sterile metal grid.</description>
-		<texturePath>Terrain/Surfaces/MetalGrid</texturePath>
+    <defName>SterileGrid</defName>
+    <label>sterile grid</label>
+    <description>Sterile flooring made of metal grating.</description>
+    <texturePath>Terrain/Surfaces/MetalGrid</texturePath>
   </TerrainDef>
-  
+
   <!-- Metal Tiles -->
-  
-  <TerrainDef Abstract="True" ParentName="FloorBase" Name="TileMetalBase">
+  <TerrainDef Abstract="True" ParentName="FloorBase" Name="Bombadier_MetalFloorBase">
     <texturePath>Terrain/Surfaces/GenericFloorTile</texturePath>
     <constructEffect>ConstructMetal</constructEffect>
     <researchPrerequisites>
@@ -1985,61 +1938,61 @@
     </researchPrerequisites>
     <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
   </TerrainDef>
-  
-  <TerrainDef ParentName="TileMetalBase" Name="Bombadier_SteelTileBase">
+
+  <TerrainDef ParentName="Bombadier_MetalFloorBase" Name="Bombadier_SteelTileBase">
     <defName>RoughMetalTile</defName>
-    <label>rough metal tile</label>
+    <label>rough steel tile</label>
     <renderPrecedence>240</renderPrecedence>
-    <description>a heavy duty metal flooring. Great for high traffic areas.</description>
-	<texturePath>Terrain/Surfaces/RoughFloorTile</texturePath>
+    <description>Heavy-duty metal flooring, well suited to high-traffic areas.</description>
+    <texturePath>Terrain/Surfaces/RoughFloorTile</texturePath>
     <color>(0.369, 0.369, 0.369)</color>
     <statBases>
       <WorkToBuild>800</WorkToBuild>
-			<Beauty>1</Beauty>
+      <Beauty>1</Beauty>
       <Cleanliness>0.2</Cleanliness>
     </statBases>
     <costList>
       <Steel>7</Steel>
     </costList>
     <designationHotKey>Misc1</designationHotKey>
-	<designatorDropdown>Floor_Steel</designatorDropdown>
+    <designatorDropdown>Floor_Steel</designatorDropdown>
   </TerrainDef>
-  
-    <TerrainDef ParentName="Bombadier_SteelTileBase">
-		<defName>SteelCargoTile</defName>
-		<label>steel cargo tile</label>
-		 <description>a heavy duty metal flooring. Great for high traffic areas.</description>
-		<texturePath>Terrain/Surfaces/CargoTile</texturePath>
-  </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_SteelTileBase">
-		<defName>SteelColonyTile</defName>
-		<label>steel colony tile</label>
-		 <description>a sleek, futuristic-looking metal tile usually found in space stations.</description>
-		<texturePath>Terrain/Surfaces/ColonyTile</texturePath>
+    <defName>SteelCargoTile</defName>
+    <label>steel cargo tile</label>
+    <description>Heavy-duty metal flooring, well suited to high-traffic areas.</description>
+    <texturePath>Terrain/Surfaces/CargoTile</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_SteelTileBase">
-		<defName>SteelPanelTile</defName>
-		<label>steel panel tile</label>
-		 <description>purposely-cut irregular metal tiles for totallitarian artistic effect.</description>
-		<texturePath>Terrain/Surfaces/PanelTile</texturePath>
+    <defName>SteelColonyTile</defName>
+    <label>steel colony tile</label>
+    <description>Sleek, futuristic metal tiles of the kind commonly found in space stations.</description>
+    <texturePath>Terrain/Surfaces/ColonyTile</texturePath>
   </TerrainDef>
-  
-    <TerrainDef ParentName="Bombadier_SteelTileBase">
-		<defName>SteelSheetTile</defName>
-		<label>steel sheet tile</label>
-		 <description>sheet metal tiling, quick to lay and robust.</description>
-		<texturePath>Terrain/Surfaces/SheetTile_C</texturePath>
+
+  <TerrainDef ParentName="Bombadier_SteelTileBase">
+    <defName>SteelPanelTile</defName>
+    <label>steel panel tile</label>
+    <description>Irregularly cut metal tiles that create a stark, totalitarian aesthetic.</description>
+    <texturePath>Terrain/Surfaces/PanelTile</texturePath>
   </TerrainDef>
-  
-   <TerrainDef ParentName="Bombadier_SteelTileBase">
-		<defName>SteelGrid</defName>
-		<label>steel grid</label>
-		 <description>standard metal grid.</description>
-		<texturePath>Terrain/Surfaces/MetalGrid</texturePath>
+
+  <TerrainDef ParentName="Bombadier_SteelTileBase">
+    <defName>SteelSheetTile</defName>
+    <label>steel sheet tile</label>
+    <description>Sheet metal flooring that is quick to lay and durable.</description>
+    <texturePath>Terrain/Surfaces/SheetTile_C</texturePath>
   </TerrainDef>
-  
+
+  <TerrainDef ParentName="Bombadier_SteelTileBase">
+    <defName>SteelGrid</defName>
+    <label>steel grid</label>
+    <description>Standard metal grating.</description>
+    <texturePath>Terrain/Surfaces/MetalGrid</texturePath>
+  </TerrainDef>
+
   <!--
   
   <TerrainDef ParentName="TileMetalBase" Name="SilverTileBase">
@@ -2127,112 +2080,109 @@
   </TerrainDef>
   
   -->
-  
-  <TerrainDef ParentName="TileMetalBase" Name="Bombadier_PlasteelTileBase">
+  <TerrainDef ParentName="Bombadier_MetalFloorBase" Name="Bombadier_PlasteelTileBase">
     <defName>PlasteelTile</defName>
     <label>plasteel tile</label>
     <renderPrecedence>240</renderPrecedence>
-    <description>Metal tiles, for that spaceship look. They are pretty, and the smooth tile surface gets a bonus to cleanliness.</description>
+    <description>Metal tiles with a sleek spaceship aesthetic. Attractive and easy to keep clean thanks to their smooth surface.</description>
     <color>(134,166,166)</color>
     <statBases>
       <WorkToBuild>800</WorkToBuild>
-			<Beauty>5</Beauty>
+      <Beauty>5</Beauty>
       <Cleanliness>0.2</Cleanliness>
     </statBases>
     <costList>
       <Plasteel>7</Plasteel>
     </costList>
     <designationHotKey>Misc1</designationHotKey>
-	<designatorDropdown>Floor_Plasteel</designatorDropdown>
+    <designatorDropdown>Floor_Plasteel</designatorDropdown>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_PlasteelTileBase">
-		<defName>RoughPlasteelTile</defName>
-		<label>rough plasteel tile</label>
-		 <description>a heavy duty plasteel flooring.</description>
-		<texturePath>Terrain/Surfaces/RoughFloorTile</texturePath>
+    <defName>RoughPlasteelTile</defName>
+    <label>rough plasteel tile</label>
+    <description>Heavy-duty plasteel flooring.</description>
+    <texturePath>Terrain/Surfaces/RoughFloorTile</texturePath>
   </TerrainDef>
-  
-    <TerrainDef ParentName="Bombadier_PlasteelTileBase">
-		<defName>PlasteelCargoTile</defName>
-		<label>plasteel cargo tile</label>
-		 <description>a heavy duty metal flooring. Great for high traffic areas.</description>
-		<texturePath>Terrain/Surfaces/CargoTile</texturePath>
-  </TerrainDef>
-  
-    <TerrainDef ParentName="Bombadier_PlasteelTileBase">
-		<defName>PlasteelColonyTile</defName>
-		<label>plasteel colony tile</label>
-		 <description>a sleek, futuristic-looking metal tile usually found in space stations.</description>
-		<texturePath>Terrain/Surfaces/ColonyTile</texturePath>
-  </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_PlasteelTileBase">
-		<defName>PlasteelPanelTile</defName>
-		<label>plasteel panel tile</label>
-		 <description>purposely-cut irregular metal tiles for totallitarian artistic effect.</description>
-		<texturePath>Terrain/Surfaces/PanelTile</texturePath>
+    <defName>PlasteelCargoTile</defName>
+    <label>plasteel cargo tile</label>
+    <description>Heavy-duty metal flooring, well suited to high-traffic areas.</description>
+    <texturePath>Terrain/Surfaces/CargoTile</texturePath>
   </TerrainDef>
-  
+
   <TerrainDef ParentName="Bombadier_PlasteelTileBase">
-		<defName>PlasteelGrid</defName>
-		<label>plasteel grid</label>
-		 <description>plasteel metal grid.</description>
-		<texturePath>Terrain/Surfaces/MetalGrid</texturePath>
+    <defName>PlasteelColonyTile</defName>
+    <label>plasteel colony tile</label>
+    <description>Sleek, futuristic metal tiles of the kind commonly found in space stations.</description>
+    <texturePath>Terrain/Surfaces/ColonyTile</texturePath>
   </TerrainDef>
-  
-    <TerrainDef ParentName="TileMetalBase" Name="Bombadier_UraniumTileBase">
+
+  <TerrainDef ParentName="Bombadier_PlasteelTileBase">
+    <defName>PlasteelPanelTile</defName>
+    <label>plasteel panel tile</label>
+    <description>Irregularly cut metal tiles that create a stark, totalitarian aesthetic.</description>
+    <texturePath>Terrain/Surfaces/PanelTile</texturePath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_PlasteelTileBase">
+    <defName>PlasteelGrid</defName>
+    <label>plasteel grid</label>
+    <description>Flooring made of plasteel grating.</description>
+    <texturePath>Terrain/Surfaces/MetalGrid</texturePath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_MetalFloorBase" Name="Bombadier_UraniumTileBase">
     <defName>UraniumTile</defName>
     <label>uranium tile</label>
     <renderPrecedence>240</renderPrecedence>
-    <description>Metal tiles, for that spaceship look. They are pretty, and the smooth tile surface gets a bonus to cleanliness.</description>
+    <description>Metal tiles with a sleek spaceship aesthetic. Attractive and easy to keep clean thanks to their smooth surface.</description>
     <color>(70,70,70)</color>
     <statBases>
       <WorkToBuild>800</WorkToBuild>
-			<Beauty>5</Beauty>
+      <Beauty>5</Beauty>
       <Cleanliness>0.2</Cleanliness>
     </statBases>
     <costList>
       <Uranium>7</Uranium>
     </costList>
     <designationHotKey>Misc1</designationHotKey>
-	<designatorDropdown>Floor_Uranium</designatorDropdown>
+    <designatorDropdown>Floor_Uranium</designatorDropdown>
   </TerrainDef>
-  
-  <TerrainDef ParentName="Bombadier_UraniumTileBase">
-		<defName>RoughUraniumTile</defName>
-		<label>rough uranium tile</label>
-		 <description>a heavy duty uranium floor.</description>
-		<texturePath>Terrain/Surfaces/RoughFloorTile</texturePath>
-  </TerrainDef>
-  
-    <TerrainDef ParentName="Bombadier_UraniumTileBase">
-		<defName>UraniumCargoTile</defName>
-		<label>uranium cargo tile</label>
-		 <description>a heavy duty metal flooring. Great for high traffic areas.</description>
-		<texturePath>Terrain/Surfaces/CargoTile</texturePath>
-  </TerrainDef>
-  
-    <TerrainDef ParentName="Bombadier_UraniumTileBase">
-		<defName>UraniumColonyTile</defName>
-		<label>uranium colony tile</label>
-		 <description>a sleek, futuristic-looking metal tile usually found in space stations.</description>
-		<texturePath>Terrain/Surfaces/ColonyTile</texturePath>
-  </TerrainDef>
-  
-  <TerrainDef ParentName="Bombadier_UraniumTileBase">
-		<defName>UraniumPanelTile</defName>
-		<label>uranium panel tile</label>
-		 <description>purposely-cut irregular metal tiles for totallitarian artistic effect.</description>
-		<texturePath>Terrain/Surfaces/PanelTile</texturePath>
-  </TerrainDef>
-  
-  <TerrainDef ParentName="Bombadier_UraniumTileBase">
-		<defName>UraniumGrid</defName>
-		<label>uranium grid</label>
-		 <description>uranium metal grid.</description>
-		<texturePath>Terrain/Surfaces/MetalGrid</texturePath>
-  </TerrainDef>
-  
 
+  <TerrainDef ParentName="Bombadier_UraniumTileBase">
+    <defName>RoughUraniumTile</defName>
+    <label>rough uranium tile</label>
+    <description>Heavy-duty uranium flooring.</description>
+    <texturePath>Terrain/Surfaces/RoughFloorTile</texturePath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_UraniumTileBase">
+    <defName>UraniumCargoTile</defName>
+    <label>uranium cargo tile</label>
+    <description>Heavy-duty metal flooring, well suited to high-traffic areas.</description>
+    <texturePath>Terrain/Surfaces/CargoTile</texturePath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_UraniumTileBase">
+    <defName>UraniumColonyTile</defName>
+    <label>uranium colony tile</label>
+    <description>Sleek, futuristic metal tiles of the kind commonly found in space stations.</description>
+    <texturePath>Terrain/Surfaces/ColonyTile</texturePath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_UraniumTileBase">
+    <defName>UraniumPanelTile</defName>
+    <label>uranium panel tile</label>
+    <description>Irregularly cut metal tiles that create a stark, totalitarian aesthetic.</description>
+    <texturePath>Terrain/Surfaces/PanelTile</texturePath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="Bombadier_UraniumTileBase">
+    <defName>UraniumGrid</defName>
+    <label>uranium grid</label>
+    <description>Flooring made of uranium grating.</description>
+    <texturePath>Terrain/Surfaces/MetalGrid</texturePath>
+  </TerrainDef>
 </Defs>

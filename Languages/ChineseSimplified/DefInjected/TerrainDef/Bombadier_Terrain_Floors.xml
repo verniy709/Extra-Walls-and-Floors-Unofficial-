@@ -6,7 +6,7 @@
   <SandstoneBlocks.label>砂岩石块地面</SandstoneBlocks.label>
   <SandstoneBlocks.description>由形状较为规整的石块铺成的地面，非常适合铺设步道。</SandstoneBlocks.description>
 
-  <SmoothSandstone.label>光滑砂岩地面</SmoothSandstone.label>
+  <SmoothSandstone.label>光滑的砂岩地面</SmoothSandstone.label>
   <SmoothSandstone.description>由紧密铺设并打磨光滑的石材构成。可用于将洞穴地面延伸至室外，或填补地面的缺口。</SmoothSandstone.description>
 
   <OrnateSandstone.label>雕花砂岩地面</OrnateSandstone.label>
@@ -18,13 +18,13 @@
   <SandstoneChequeredTile.label>砂岩棋盘格地砖</SandstoneChequeredTile.label>
   <SandstoneChequeredTile.description>由深浅两色的石砖交错铺设成棋盘格图案。</SandstoneChequeredTile.description>
 
-  <TribalTilesSandstone.label>砂岩部落地砖（甲）</TribalTilesSandstone.label>
+  <TribalTilesSandstone.label>砂岩部落地砖A</TribalTilesSandstone.label>
   <TribalTilesSandstone.description>饰有精细纹样的石质地砖。</TribalTilesSandstone.description>
 
-  <TribalTilesBSandstone.label>砂岩部落地砖（乙）</TribalTilesBSandstone.label>
+  <TribalTilesBSandstone.label>砂岩部落地砖B</TribalTilesBSandstone.label>
   <TribalTilesBSandstone.description>饰有精细纹样的石质地砖。</TribalTilesBSandstone.description>
 
-  <TribalTilesCSandstone.label>砂岩部落地砖（丙）</TribalTilesCSandstone.label>
+  <TribalTilesCSandstone.label>砂岩部落地砖C</TribalTilesCSandstone.label>
   <TribalTilesCSandstone.description>饰有精细纹样的石质地砖。</TribalTilesCSandstone.description>
 
   <IrregularGranite.label>花岗岩拼石地面</IrregularGranite.label>
@@ -33,7 +33,7 @@
   <GraniteBlocks.label>花岗岩石块地面</GraniteBlocks.label>
   <GraniteBlocks.description>由形状较为规整的石块铺成的地面，非常适合铺设步道。</GraniteBlocks.description>
 
-  <SmoothGranite.label>光滑花岗岩地面</SmoothGranite.label>
+  <SmoothGranite.label>光滑的花岗岩地面</SmoothGranite.label>
   <SmoothGranite.description>由紧密铺设并打磨光滑的石材构成。可用于将洞穴地面延伸至室外，或填补地面的缺口。</SmoothGranite.description>
 
   <OrnateGranite.label>雕花花岗岩地面</OrnateGranite.label>
@@ -45,13 +45,13 @@
   <GraniteChequeredTile.label>花岗岩棋盘格地砖</GraniteChequeredTile.label>
   <GraniteChequeredTile.description>由深浅两色的石砖交错铺设成棋盘格图案。</GraniteChequeredTile.description>
 
-  <TribalTilesGranite.label>花岗岩部落地砖（甲）</TribalTilesGranite.label>
+  <TribalTilesGranite.label>花岗岩部落地砖A</TribalTilesGranite.label>
   <TribalTilesGranite.description>饰有精细纹样的石质地砖。</TribalTilesGranite.description>
 
-  <TribalTilesBGranite.label>花岗岩部落地砖（乙）</TribalTilesBGranite.label>
+  <TribalTilesBGranite.label>花岗岩部落地砖B</TribalTilesBGranite.label>
   <TribalTilesBGranite.description>饰有精细纹样的石质地砖。</TribalTilesBGranite.description>
 
-  <TribalTilesCGranite.label>花岗岩部落地砖（丙）</TribalTilesCGranite.label>
+  <TribalTilesCGranite.label>花岗岩部落地砖C</TribalTilesCGranite.label>
   <TribalTilesCGranite.description>饰有精细纹样的石质地砖。</TribalTilesCGranite.description>
 
   <IrregularLimestone.label>石灰岩拼石地面</IrregularLimestone.label>
@@ -60,7 +60,7 @@
   <LimestoneBlocks.label>石灰岩石块地面</LimestoneBlocks.label>
   <LimestoneBlocks.description>由形状较为规整的石块铺成的地面，非常适合铺设步道。</LimestoneBlocks.description>
 
-  <SmoothLimestone.label>光滑石灰岩地面</SmoothLimestone.label>
+  <SmoothLimestone.label>光滑的石灰岩地面</SmoothLimestone.label>
   <SmoothLimestone.description>由紧密铺设并打磨光滑的石材构成。可用于将洞穴地面延伸至室外，或填补地面的缺口。</SmoothLimestone.description>
 
   <OrnateLimestone.label>雕花石灰岩地面</OrnateLimestone.label>
@@ -72,13 +72,13 @@
   <LimestoneChequeredTile.label>石灰岩棋盘格地砖</LimestoneChequeredTile.label>
   <LimestoneChequeredTile.description>由深浅两色的石砖交错铺设成棋盘格图案。</LimestoneChequeredTile.description>
 
-  <TribalTilesLimestone.label>石灰岩部落地砖（甲）</TribalTilesLimestone.label>
+  <TribalTilesLimestone.label>石灰岩部落地砖A</TribalTilesLimestone.label>
   <TribalTilesLimestone.description>饰有精细纹样的石质地砖。</TribalTilesLimestone.description>
 
-  <TribalTilesBLimestone.label>石灰岩部落地砖（乙）</TribalTilesBLimestone.label>
+  <TribalTilesBLimestone.label>石灰岩部落地砖B</TribalTilesBLimestone.label>
   <TribalTilesBLimestone.description>饰有精细纹样的石质地砖。</TribalTilesBLimestone.description>
 
-  <TribalTilesCLimestone.label>石灰岩部落地砖（丙）</TribalTilesCLimestone.label>
+  <TribalTilesCLimestone.label>石灰岩部落地砖C</TribalTilesCLimestone.label>
   <TribalTilesCLimestone.description>饰有精细纹样的石质地砖。</TribalTilesCLimestone.description>
 
   <IrregularSlate.label>板岩拼石地面</IrregularSlate.label>
@@ -87,7 +87,7 @@
   <SlateBlocks.label>板岩石块地面</SlateBlocks.label>
   <SlateBlocks.description>由形状较为规整的石块铺成的地面，非常适合铺设步道。</SlateBlocks.description>
 
-  <SmoothSlate.label>光滑板岩地面</SmoothSlate.label>
+  <SmoothSlate.label>光滑的板岩地面</SmoothSlate.label>
   <SmoothSlate.description>由紧密铺设并打磨光滑的石材构成。可用于将洞穴地面延伸至室外，或填补地面的缺口。</SmoothSlate.description>
 
   <OrnateSlate.label>雕花板岩地面</OrnateSlate.label>
@@ -99,13 +99,13 @@
   <SlateChequeredTile.label>板岩棋盘格地砖</SlateChequeredTile.label>
   <SlateChequeredTile.description>由深浅两色的石砖交错铺设成棋盘格图案。</SlateChequeredTile.description>
 
-  <TribalTilesSlate.label>板岩部落地砖（甲）</TribalTilesSlate.label>
+  <TribalTilesSlate.label>板岩部落地砖A</TribalTilesSlate.label>
   <TribalTilesSlate.description>饰有精细纹样的石质地砖。</TribalTilesSlate.description>
 
-  <TribalTilesBSlate.label>板岩部落地砖（乙）</TribalTilesBSlate.label>
+  <TribalTilesBSlate.label>板岩部落地砖B</TribalTilesBSlate.label>
   <TribalTilesBSlate.description>饰有精细纹样的石质地砖。</TribalTilesBSlate.description>
 
-  <TribalTilesCSlate.label>板岩部落地砖（丙）</TribalTilesCSlate.label>
+  <TribalTilesCSlate.label>板岩部落地砖C</TribalTilesCSlate.label>
   <TribalTilesCSlate.description>饰有精细纹样的石质地砖。</TribalTilesCSlate.description>
 
   <IrregularMarble.label>大理石拼石地面</IrregularMarble.label>
@@ -114,7 +114,7 @@
   <MarbleBlocks.label>大理石石块地面</MarbleBlocks.label>
   <MarbleBlocks.description>由形状较为规整的石块铺成的地面，非常适合铺设步道。</MarbleBlocks.description>
 
-  <SmoothMarble.label>光滑大理石地面</SmoothMarble.label>
+  <SmoothMarble.label>光滑的大理石地面</SmoothMarble.label>
   <SmoothMarble.description>由紧密铺设并打磨光滑的石材构成。可用于将洞穴地面延伸至室外，或填补地面的缺口。</SmoothMarble.description>
 
   <OrnateMarble.label>雕花大理石地面</OrnateMarble.label>
@@ -126,13 +126,13 @@
   <MarbleChequeredTile.label>大理石棋盘格地砖</MarbleChequeredTile.label>
   <MarbleChequeredTile.description>由深浅两色的石砖交错铺设成棋盘格图案。</MarbleChequeredTile.description>
 
-  <TribalTilesMarble.label>大理石部落地砖（甲）</TribalTilesMarble.label>
+  <TribalTilesMarble.label>大理石部落地砖A</TribalTilesMarble.label>
   <TribalTilesMarble.description>饰有精细纹样的石质地砖。</TribalTilesMarble.description>
 
-  <TribalTilesBMarble.label>大理石部落地砖（乙）</TribalTilesBMarble.label>
+  <TribalTilesBMarble.label>大理石部落地砖B</TribalTilesBMarble.label>
   <TribalTilesBMarble.description>饰有精细纹样的石质地砖。</TribalTilesBMarble.description>
 
-  <TribalTilesCMarble.label>大理石部落地砖（丙）</TribalTilesCMarble.label>
+  <TribalTilesCMarble.label>大理石部落地砖C</TribalTilesCMarble.label>
   <TribalTilesCMarble.description>饰有精细纹样的石质地砖。</TribalTilesCMarble.description>
 
   <Astroflora.label>仿真草花地毯</Astroflora.label>
@@ -141,58 +141,58 @@
   <Astrorock.label>仿真草地石径</Astrorock.label>
   <Astrorock.description>在仿真草坪上装饰性地铺设光滑的金属石块，非常适合用作花园小径或边界。</Astrorock.description>
 
-  <BurnedAstroturf.label>烧毁的仿真草花地毯</BurnedAstroturf.label>
-  <BurnedAstroturf.description>烧毁的仿真草坪地毯。</BurnedAstroturf.description>
+  <BurnedAstroturf.label>被烧毁的仿真草花地毯</BurnedAstroturf.label>
+  <BurnedAstroturf.description>被烧毁的仿真草坪地毯。</BurnedAstroturf.description>
 
   <BloodyConcrete.label>血迹混凝土地面</BloodyConcrete.label>
   <BloodyConcrete.description>带有血迹的粗糙混凝土地面，无论血迹是真是假，都能为屠宰间或刑讯室增添氛围。</BloodyConcrete.description>
 
-  <BloodyPavedTile.label>血迹混凝土板</BloodyPavedTile.label>
+  <BloodyPavedTile.label>血迹铺装地砖</BloodyPavedTile.label>
   <BloodyPavedTile.description>带有血迹的混凝土铺地板，增添了一丝恐怖的气息。</BloodyPavedTile.description>
 
-  <WhiteConcrete.label>白色涂漆混凝土</WhiteConcrete.label>
+  <WhiteConcrete.label>白色涂漆混凝土地面</WhiteConcrete.label>
   <WhiteConcrete.description>涂有油漆的粗糙混凝土地面，易于铺设，行走速度快，也有助于划分储存区域。</WhiteConcrete.description>
 
-  <WhiteHazardConcrete.label>白色警示混凝土</WhiteHazardConcrete.label>
+  <WhiteHazardConcrete.label>白色警示混凝土地面</WhiteHazardConcrete.label>
   <WhiteHazardConcrete.description>绘有警示条纹的粗糙混凝土地面，常见于发达世界，非常适合标示危险区域。</WhiteHazardConcrete.description>
 
-  <RedConcrete.label>红色涂漆混凝土</RedConcrete.label>
+  <RedConcrete.label>红色涂漆混凝土地面</RedConcrete.label>
   <RedConcrete.description>涂有油漆的粗糙混凝土地面，易于铺设，行走速度快，也有助于划分储存区域。</RedConcrete.description>
 
-  <RedHazardConcrete.label>红色警示混凝土</RedHazardConcrete.label>
+  <RedHazardConcrete.label>红色警示混凝土地面</RedHazardConcrete.label>
   <RedHazardConcrete.description>绘有警示条纹的粗糙混凝土地面，常见于发达世界，非常适合标示危险区域。</RedHazardConcrete.description>
 
-  <YellowConcrete.label>黄色涂漆混凝土</YellowConcrete.label>
+  <YellowConcrete.label>黄色涂漆混凝土地面</YellowConcrete.label>
   <YellowConcrete.description>涂有油漆的粗糙混凝土地面，易于铺设，行走速度快，也有助于划分储存区域。</YellowConcrete.description>
 
-  <YellowHazardConcrete.label>黄色警示混凝土</YellowHazardConcrete.label>
+  <YellowHazardConcrete.label>黄色警示混凝土地面</YellowHazardConcrete.label>
   <YellowHazardConcrete.description>绘有警示条纹的粗糙混凝土地面，常见于发达世界，非常适合标示危险区域。</YellowHazardConcrete.description>
 
-  <OrangeConcrete.label>橙色涂漆混凝土</OrangeConcrete.label>
+  <OrangeConcrete.label>橙色涂漆混凝土地面</OrangeConcrete.label>
   <OrangeConcrete.description>涂有油漆的粗糙混凝土地面，易于铺设，行走速度快，也有助于划分储存区域。</OrangeConcrete.description>
 
-  <OrangeHazardConcrete.label>橙色警示混凝土</OrangeHazardConcrete.label>
+  <OrangeHazardConcrete.label>橙色警示混凝土地面</OrangeHazardConcrete.label>
   <OrangeHazardConcrete.description>绘有警示条纹的粗糙混凝土地面，常见于发达世界，非常适合标示危险区域。</OrangeHazardConcrete.description>
 
-  <BlueConcrete.label>蓝色涂漆混凝土</BlueConcrete.label>
+  <BlueConcrete.label>蓝色涂漆混凝土地面</BlueConcrete.label>
   <BlueConcrete.description>涂有油漆的粗糙混凝土地面，易于铺设，行走速度快，也有助于划分储存区域。</BlueConcrete.description>
 
-  <BlueHazardConcrete.label>蓝色警示混凝土</BlueHazardConcrete.label>
+  <BlueHazardConcrete.label>蓝色警示混凝土地面</BlueHazardConcrete.label>
   <BlueHazardConcrete.description>绘有警示条纹的粗糙混凝土地面，常见于发达世界，非常适合标示危险区域。</BlueHazardConcrete.description>
 
-  <GreenConcrete.label>绿色涂漆混凝土</GreenConcrete.label>
+  <GreenConcrete.label>绿色涂漆混凝土地面</GreenConcrete.label>
   <GreenConcrete.description>涂有油漆的粗糙混凝土地面，易于铺设，行走速度快，也有助于划分储存区域。</GreenConcrete.description>
 
-  <GreenHazardConcrete.label>绿色警示混凝土</GreenHazardConcrete.label>
+  <GreenHazardConcrete.label>绿色警示混凝土地面</GreenHazardConcrete.label>
   <GreenHazardConcrete.description>绘有警示条纹的粗糙混凝土地面，常见于发达世界，非常适合标示危险区域。</GreenHazardConcrete.description>
 
-  <BrownConcrete.label>棕色涂漆混凝土</BrownConcrete.label>
+  <BrownConcrete.label>棕色涂漆混凝土地面</BrownConcrete.label>
   <BrownConcrete.description>涂有油漆的粗糙混凝土地面，易于铺设，行走速度快，也有助于划分储存区域。</BrownConcrete.description>
 
-  <BrownHazardConcrete.label>棕色警示混凝土</BrownHazardConcrete.label>
+  <BrownHazardConcrete.label>棕色警示混凝土地面</BrownHazardConcrete.label>
   <BrownHazardConcrete.description>绘有警示条纹的粗糙混凝土地面，常见于发达世界，非常适合标示危险区域。</BrownHazardConcrete.description>
 
-  <BlackConcrete.label>黑色涂漆混凝土</BlackConcrete.label>
+  <BlackConcrete.label>黑色涂漆混凝土地面</BlackConcrete.label>
   <BlackConcrete.description>涂有油漆的粗糙混凝土地面，易于铺设，行走速度快，也有助于划分储存区域。</BlackConcrete.description>
 
   <CrossWoodFloor.label>交错木地板</CrossWoodFloor.label>
@@ -201,7 +201,7 @@
   <MosaicWoodFloor.label>拼花木地板</MosaicWoodFloor.label>
   <MosaicWoodFloor.description>具有典雅的装饰性外观，同时坚固耐用，铺设快捷。</MosaicWoodFloor.description>
 
-  <OrnateWoodFloor.label>华饰木地板</OrnateWoodFloor.label>
+  <OrnateWoodFloor.label>华丽木地板</OrnateWoodFloor.label>
   <OrnateWoodFloor.description>外观华丽奢华，同时兼具实用性与耐磨性。</OrnateWoodFloor.description>
 
   <SpacerWoodFloor.label>太空风格木地板</SpacerWoodFloor.label>
@@ -216,7 +216,7 @@
   <DarkMosaicWoodFloor.label>深色拼花木地板</DarkMosaicWoodFloor.label>
   <DarkMosaicWoodFloor.description>具有典雅的装饰性外观，同时坚固耐用，铺设快捷。</DarkMosaicWoodFloor.description>
 
-  <DarkOrnateWoodFloor.label>深色华饰木地板</DarkOrnateWoodFloor.label>
+  <DarkOrnateWoodFloor.label>深色华丽木地板</DarkOrnateWoodFloor.label>
   <DarkOrnateWoodFloor.description>外观华丽奢华，同时兼具实用性与耐磨性。</DarkOrnateWoodFloor.description>
 
   <DarkSpacerWoodFloor.label>深色太空风格木地板</DarkSpacerWoodFloor.label>
@@ -231,7 +231,7 @@
   <NaturalMosaicWoodFloor.label>原色拼花木地板</NaturalMosaicWoodFloor.label>
   <NaturalMosaicWoodFloor.description>具有典雅的装饰性外观，同时坚固耐用，铺设快捷。</NaturalMosaicWoodFloor.description>
 
-  <NaturalOrnateWoodFloor.label>原色华饰木地板</NaturalOrnateWoodFloor.label>
+  <NaturalOrnateWoodFloor.label>原色华丽木地板</NaturalOrnateWoodFloor.label>
   <NaturalOrnateWoodFloor.description>外观华丽奢华，同时兼具实用性与耐磨性。</NaturalOrnateWoodFloor.description>
 
   <NaturalSpacerWoodFloor.label>原色太空风格木地板</NaturalSpacerWoodFloor.label>
@@ -246,28 +246,28 @@
   <AntiqueMosaicWoodFloor.label>复古拼花木地板</AntiqueMosaicWoodFloor.label>
   <AntiqueMosaicWoodFloor.description>具有典雅的装饰性外观，同时坚固耐用，铺设快捷。</AntiqueMosaicWoodFloor.description>
 
-  <AntiqueOrnateWoodFloor.label>复古华饰木地板</AntiqueOrnateWoodFloor.label>
+  <AntiqueOrnateWoodFloor.label>复古华丽木地板</AntiqueOrnateWoodFloor.label>
   <AntiqueOrnateWoodFloor.description>外观华丽奢华，同时兼具实用性与耐磨性。</AntiqueOrnateWoodFloor.description>
 
   <AntiqueSpacerWoodFloor.label>复古太空风格木地板</AntiqueSpacerWoodFloor.label>
   <AntiqueSpacerWoodFloor.description>太空时代风格的木地板，兼具未来设计的简洁线条和抛光木材的温润质感。</AntiqueSpacerWoodFloor.description>
 
-  <BurnedCrossWoodFloor.label>烧毁的交错木地板</BurnedCrossWoodFloor.label>
-  <BurnedCrossWoodFloor.description>烧毁的交错木地板。</BurnedCrossWoodFloor.description>
+  <BurnedCrossWoodFloor.label>被烧毁的交错木地板</BurnedCrossWoodFloor.label>
+  <BurnedCrossWoodFloor.description>被烧毁的交错木地板。</BurnedCrossWoodFloor.description>
 
-  <BurnedMosaicWoodFloor.label>烧毁的拼花木地板</BurnedMosaicWoodFloor.label>
-  <BurnedMosaicWoodFloor.description>烧毁的拼花木地板。</BurnedMosaicWoodFloor.description>
+  <BurnedMosaicWoodFloor.label>被烧毁的拼花木地板</BurnedMosaicWoodFloor.label>
+  <BurnedMosaicWoodFloor.description>被烧毁的拼花木地板。</BurnedMosaicWoodFloor.description>
 
-  <BurnedOrnateWoodFloor.label>烧毁的华饰木地板</BurnedOrnateWoodFloor.label>
-  <BurnedOrnateWoodFloor.description>烧毁的华饰木地板。</BurnedOrnateWoodFloor.description>
+  <BurnedOrnateWoodFloor.label>被烧毁的华丽木地板</BurnedOrnateWoodFloor.label>
+  <BurnedOrnateWoodFloor.description>被烧毁的华饰木地板。</BurnedOrnateWoodFloor.description>
 
-  <BurnedSpacerWoodFloor.label>烧毁的太空风格木地板</BurnedSpacerWoodFloor.label>
-  <BurnedSpacerWoodFloor.description>烧毁的太空风格木地板。</BurnedSpacerWoodFloor.description>
+  <BurnedSpacerWoodFloor.label>被烧毁的太空风格木地板</BurnedSpacerWoodFloor.label>
+  <BurnedSpacerWoodFloor.description>被烧毁的太空风格木地板。</BurnedSpacerWoodFloor.description>
 
-  <RustyTile.label>锈蚀钢地砖</RustyTile.label>
+  <RustyTile.label>锈蚀钢质地砖</RustyTile.label>
   <RustyTile.description>锈蚀的钢制地砖，具有工厂风格。</RustyTile.description>
 
-  <BloodyRustyTile.label>血迹钢地砖</BloodyRustyTile.label>
+  <BloodyRustyTile.label>血迹钢质地砖</BloodyRustyTile.label>
   <BloodyRustyTile.description>带有血迹的锈蚀钢制地砖，易于清洁，却仍然丑陋……还有些阴森。</BloodyRustyTile.description>
 
   <RustySheetTile.label>锈蚀薄板地面</RustySheetTile.label>
@@ -292,7 +292,7 @@
   <RustyMetalGrid.description>实用的殖民地地板，因长期暴露于外界环境而锈蚀。</RustyMetalGrid.description>
 
   <BloodyMetalGrid.label>血迹金属格栅</BloodyMetalGrid.label>
-  <BloodyMetalGrid.description>实用的空间站地板，因长期暴露于外界环境而锈蚀。</BloodyMetalGrid.description>
+  <BloodyMetalGrid.description>实用的空间站金属格栅地板，因长期暴露于外界环境而锈蚀，并沾有血迹。</BloodyMetalGrid.description>
 
   <SterileSheetTile.label>无菌薄板地面</SterileSheetTile.label>
   <SterileSheetTile.description>无菌金属薄板地面。</SterileSheetTile.description>
@@ -303,47 +303,47 @@
   <SterileGrid.label>无菌格栅</SterileGrid.label>
   <SterileGrid.description>无菌金属格栅地面。</SterileGrid.description>
 
-  <RoughMetalTile.label>粗糙钢地砖</RoughMetalTile.label>
+  <RoughMetalTile.label>粗糙钢质地砖</RoughMetalTile.label>
   <RoughMetalTile.description>坚固耐用的重型金属地板，非常适合人员频繁通行的区域。</RoughMetalTile.description>
 
-  <RoughPlasteelTile.label>粗糙塑钢地砖</RoughPlasteelTile.label>
-  <RoughPlasteelTile.description>坚固耐用的重型塑钢地板。</RoughPlasteelTile.description>
+  <RoughPlasteelTile.label>粗糙玻璃钢地砖</RoughPlasteelTile.label>
+  <RoughPlasteelTile.description>坚固耐用的重型玻璃钢地板。</RoughPlasteelTile.description>
 
   <RoughUraniumTile.label>粗糙铀地砖</RoughUraniumTile.label>
   <RoughUraniumTile.description>坚固耐用的重型铀制地板。</RoughUraniumTile.description>
 
-  <SteelSheetTile.label>钢薄板地面</SteelSheetTile.label>
+  <SteelSheetTile.label>钢质薄板地面</SteelSheetTile.label>
   <SteelSheetTile.description>由金属薄板铺成的地面，铺设快捷，坚固耐用。</SteelSheetTile.description>
 
-  <PlasteelTile.label>塑钢地砖</PlasteelTile.label>
+  <PlasteelTile.label>玻璃钢地砖</PlasteelTile.label>
   <PlasteelTile.description>具有太空飞船风格的金属地砖，外观美观，光滑的表面也有助于保持清洁。</PlasteelTile.description>
 
   <UraniumTile.label>铀地砖</UraniumTile.label>
   <UraniumTile.description>具有太空飞船风格的金属地砖，外观美观，光滑的表面也有助于保持清洁。</UraniumTile.description>
 
-  <SteelCargoTile.label>钢货舱地砖</SteelCargoTile.label>
+  <SteelCargoTile.label>钢质货舱地砖</SteelCargoTile.label>
   <SteelCargoTile.description>坚固耐用的重型金属地板，非常适合人员频繁通行的区域。</SteelCargoTile.description>
 
-  <SteelColonyTile.label>钢殖民地地砖</SteelColonyTile.label>
+  <SteelColonyTile.label>钢质殖民地地砖</SteelColonyTile.label>
   <SteelColonyTile.description>外观简洁、富有未来感的金属地砖，常见于空间站。</SteelColonyTile.description>
 
-  <SteelPanelTile.label>钢拼板地面</SteelPanelTile.label>
+  <SteelPanelTile.label>钢质拼板地面</SteelPanelTile.label>
   <SteelPanelTile.description>刻意切割成不规则形状的金属地砖，营造出极权主义风格的艺术效果。</SteelPanelTile.description>
 
-  <SteelGrid.label>钢格栅</SteelGrid.label>
+  <SteelGrid.label>钢质格栅</SteelGrid.label>
   <SteelGrid.description>标准金属格栅地面。</SteelGrid.description>
 
-  <PlasteelCargoTile.label>塑钢货舱地砖</PlasteelCargoTile.label>
+  <PlasteelCargoTile.label>玻璃钢货舱地砖</PlasteelCargoTile.label>
   <PlasteelCargoTile.description>坚固耐用的重型金属地板，非常适合人员频繁通行的区域。</PlasteelCargoTile.description>
 
-  <PlasteelColonyTile.label>塑钢殖民地地砖</PlasteelColonyTile.label>
+  <PlasteelColonyTile.label>玻璃钢殖民地地砖</PlasteelColonyTile.label>
   <PlasteelColonyTile.description>外观简洁、富有未来感的金属地砖，常见于空间站。</PlasteelColonyTile.description>
 
-  <PlasteelPanelTile.label>塑钢拼板地面</PlasteelPanelTile.label>
+  <PlasteelPanelTile.label>玻璃钢拼板地面</PlasteelPanelTile.label>
   <PlasteelPanelTile.description>刻意切割成不规则形状的金属地砖，营造出极权主义风格的艺术效果。</PlasteelPanelTile.description>
 
-  <PlasteelGrid.label>塑钢格栅</PlasteelGrid.label>
-  <PlasteelGrid.description>塑钢制金属格栅地面。</PlasteelGrid.description>
+  <PlasteelGrid.label>玻璃钢格栅</PlasteelGrid.label>
+  <PlasteelGrid.description>玻璃钢制金属格栅地面。</PlasteelGrid.description>
 
   <UraniumCargoTile.label>铀货舱地砖</UraniumCargoTile.label>
   <UraniumCargoTile.description>坚固耐用的重型金属地板，非常适合人员频繁通行的区域。</UraniumCargoTile.description>

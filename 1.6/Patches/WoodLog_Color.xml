@@ -1,21 +1,18 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <Patch>
-
-	<Operation Class="PatchOperationConditional">
-		<xpath>/Defs/ThingDef[defName="WoodLog"]/graphicData/color</xpath>
-		<match Class="PatchOperationReplace">
-			<xpath>/Defs/ThingDef[defName="WoodLog"]/graphicData/color</xpath>
-			<value>
-				<color>(160,115,85)</color>
-			</value>
-		</match>
-		<nomatch Class="PatchOperationAdd">
-			<xpath>/Defs/ThingDef[defName="WoodLog"]/graphicData</xpath>
-			<value>
-				<color>(160,115,85)</color>
-			</value>
-		</nomatch>
-	</Operation>
-
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="WoodLog"]/graphicData/color</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="WoodLog"]/graphicData/color</xpath>
+      <value>
+        <color>(160,115,85)</color>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="WoodLog"]/graphicData</xpath>
+      <value>
+        <color>(160,115,85)</color>
+      </value>
+    </nomatch>
+  </Operation>
 </Patch>
-

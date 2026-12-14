@@ -1,6 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
   <ThingDef ParentName="BuildingBase" Name="Bombadier_WallBase" Abstract="True">
     <thingClass>Building</thingClass>
     <category>Building</category>
@@ -42,7 +41,8 @@
     <selectable>true</selectable>
     <neverMultiSelect>true</neverMultiSelect>
     <useStuffTerrainAffordance>true</useStuffTerrainAffordance>
-    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded> <!-- Best affordance needed for stone -->
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <!-- Best affordance needed for stone -->
     <holdsRoof>true</holdsRoof>
     <designationCategory>Structure</designationCategory>
     <uiOrder>2000</uiOrder>
@@ -87,18 +87,17 @@
     <designationHotKey>Misc3</designationHotKey>
   </ThingDef>
 
-	<!-- Extra Woody Walls -->
-	
-	<ThingDef ParentName="Bombadier_WallBase" Name="Bombadier_WoodWallBase" Abstract="True">
+  <!-- Extra Woody Walls -->
+  <ThingDef ParentName="Bombadier_WallBase" Name="Bombadier_WoodWallBase" Abstract="True">
     <stuffCategories Inherit="False">
       <li>Woody</li>
     </stuffCategories>
   </ThingDef>
-  
+
   <ThingDef ParentName="Bombadier_WoodWallBase">
     <defName>TownWall</defName>
-    <label>town wall</label>
-    <description>Panels insulated with dried mud or clay.</description>
+    <label>mud panel wall</label>
+    <description>A panel wall insulated with dried mud or clay.</description>
     <graphicData>
       <texPath>Things/Building/Linked/TownWall</texPath>
       <graphicClass>Graphic_Appearances</graphicClass>
@@ -114,7 +113,7 @@
   <ThingDef ParentName="Bombadier_WoodWallBase">
     <defName>LogWall</defName>
     <label>log wall</label>
-    <description>Felled trees tied together with rope. One of mans earliest forms of shelter.</description>
+    <description>Logs lashed together with rope. One of humanity's earliest forms of shelter.</description>
     <graphicData>
       <texPath>Things/Building/Linked/LogWall_Atlas</texPath>
     </graphicData>
@@ -127,11 +126,10 @@
   </ThingDef>
 
   <!-- Extra Stony Walls -->
-
   <ThingDef ParentName="Bombadier_WallBase" Name="Bombadier_StonyWallBase">
     <defName>SmoothStoneWall</defName>
     <label>smooth stone wall</label>
-    <description>Stone wall, smoothed and polished to improve it's appearance. Can be used to extend a cave system or replace damaged smoothed rock.</description>
+    <description>A stone wall smoothed and polished for a more attractive finish. Useful for extending cave systems or replacing damaged smooth rock walls.</description>
     <graphicData>
       <texPath>Things/Building/Linked/RockSmooth_Atlas</texPath>
     </graphicData>
@@ -149,7 +147,7 @@
   <ThingDef ParentName="Bombadier_StonyWallBase">
     <defName>OrnateWall</defName>
     <label>ornate stone wall</label>
-    <description>A finely crafted ornate stone wall, mimicking styles often found in medieval ruins.</description>
+    <description>A finely crafted stone wall inspired by the ornate masonry found in medieval ruins.</description>
     <graphicData>
       <texPath>Things/Building/Linked/OrnateWall_Atlas</texPath>
     </graphicData>
@@ -163,8 +161,8 @@
 
   <ThingDef ParentName="Bombadier_StonyWallBase">
     <defName>StoneBlockWall</defName>
-    <label>classic stone wall</label>
-    <description>A classic stone wall, sturdy and reliable.</description>
+    <label>traditional stone wall</label>
+    <description>A traditional stone wall. Sturdy and reliable.</description>
     <graphicData>
       <texPath>Things/Building/Linked/StoneWall_Atlas</texPath>
     </graphicData>
@@ -179,7 +177,7 @@
   <ThingDef ParentName="Bombadier_StonyWallBase">
     <defName>OldStoneWall</defName>
     <label>old stone wall</label>
-    <description>An aged stone wall, full of character.</description>
+    <description>A weathered stone wall with plenty of character.</description>
     <graphicData>
       <texPath>Things/Building/Linked/OldStoneWall_Atlas</texPath>
     </graphicData>
@@ -192,11 +190,10 @@
   </ThingDef>
 
   <!-- Masked Stony Walls -->
-
   <ThingDef ParentName="Bombadier_StonyWallBase">
     <defName>StoneTribeWall</defName>
-    <label>tribe wall</label>
-    <description>A primitive-looking wall adorned with tribal patterns.</description>
+    <label>tribal stone wall</label>
+    <description>A rustic stone wall adorned with tribal patterns.</description>
     <graphicData>
       <texPath>Things/Building/Linked/TribeWall</texPath>
       <graphicClass>Graphic_Appearances</graphicClass>
@@ -216,11 +213,10 @@
   </ThingDef>
 
   <!-- Extra Metallic Walls -->
-
   <ThingDef ParentName="Bombadier_WallBase" Name="Bombadier_MetallicWallBase">
     <defName>IndWall</defName>
     <label>industrial wall</label>
-    <description>A metallic wall made up of various panels seamlessly fused together. Alien-like in appearance.</description>
+    <description>A metal wall made of seamlessly joined panels, giving it an otherworldly appearance.</description>
     <graphicData>
       <texPath>Things/Building/Linked/IndWall_Atlas</texPath>
     </graphicData>
@@ -237,8 +233,8 @@
 
   <ThingDef ParentName="Bombadier_MetallicWallBase">
     <defName>PanelWall</defName>
-    <label>panel wall</label>
-    <description>Corrugated metal sheeting. Common where appearance isn't important or where a robust and resistant wall is needed quickly.</description>
+    <label>corrugated metal wall</label>
+    <description>A wall made of corrugated metal sheets. Useful when appearance is secondary or a sturdy wall is needed quickly.</description>
     <graphicData>
       <texPath>Things/Building/Linked/PanelWall</texPath>
       <graphicClass>Graphic_Appearances</graphicClass>
@@ -254,7 +250,7 @@
   <ThingDef ParentName="Bombadier_MetallicWallBase">
     <defName>ColonyWall</defName>
     <label>colony wall</label>
-    <description>Space colony-style wall for all your colony building needs.</description>
+    <description>A wall modeled on those found in space colonies, suitable for a wide range of structures.</description>
     <graphicData>
       <texPath>Things/Building/Linked/ColonyWall_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -270,7 +266,7 @@
   <ThingDef ParentName="Bombadier_MetallicWallBase">
     <defName>CargoWall</defName>
     <label>cargo wall</label>
-    <description>Metal panels locked together like those found in space-warehouses and low-pressure atmospheres.</description>
+    <description>Interlocking metal panels of the kind found in space warehouses and low-pressure environments.</description>
     <graphicData>
       <texPath>Things/Building/Linked/CargoWall_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -284,11 +280,10 @@
   </ThingDef>
 
   <!-- Steel Walls -->
-
   <ThingDef ParentName="Bombadier_WallBase" Name="Bombadier_SteelWallBase">
     <defName>RustySmoothWall</defName>
-    <label>aged smooth wall</label>
-    <description>A steel wall with a smooth finish, discoloured with age.</description>
+    <label>aged smooth steel wall</label>
+    <description>A smooth steel wall discolored by age.</description>
     <thingClass>Building</thingClass>
     <category>Building</category>
     <graphicData>
@@ -308,7 +303,7 @@
   <ThingDef ParentName="Bombadier_SteelWallBase">
     <defName>RustyIndWall</defName>
     <label>aged industrial wall</label>
-    <description>Corrugated industrial era metal sheeting. Aged and battered.</description>
+    <description>A battered wall made of corrugated metal sheets from the industrial era.</description>
     <graphicData>
       <texPath>Things/Building/Linked/RustyIndWall_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -324,7 +319,7 @@
   <ThingDef ParentName="Bombadier_SteelWallBase">
     <defName>RustyPanelWall</defName>
     <label>aged steel panel wall</label>
-    <description>Old steel panels that are almost alien-like in appearance.</description>
+    <description>A wall made of old steel panels with an almost alien appearance.</description>
     <graphicData>
       <texPath>Things/Building/Linked/RustyPanelWall_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -340,7 +335,7 @@
   <ThingDef ParentName="Bombadier_SteelWallBase">
     <defName>RustyColonyWall</defName>
     <label>aged colony wall</label>
-    <description>These walls have the eerie look of a long derelict space colony.</description>
+    <description>A weathered wall with the eerie appearance of a long-abandoned space colony.</description>
     <graphicData>
       <texPath>Things/Building/Linked/RustyColonyWall_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -356,7 +351,7 @@
   <ThingDef ParentName="Bombadier_SteelWallBase">
     <defName>RustyCargoWall</defName>
     <label>aged cargo wall</label>
-    <description>A look consistant with an abandoned space station.</description>
+    <description>A weathered wall reminiscent of an abandoned space station.</description>
     <graphicData>
       <texPath>Things/Building/Linked/RustyCargoWall_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -368,5 +363,4 @@
       </blueprintGraphicData>
     </building>
   </ThingDef>
-
 </Defs>

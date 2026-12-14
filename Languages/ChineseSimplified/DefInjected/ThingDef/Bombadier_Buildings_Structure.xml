@@ -12,7 +12,7 @@
   <OrnateWall.label>雕花石墙</OrnateWall.label>
   <OrnateWall.description>工艺精湛的装饰性石墙，仿照中世纪遗迹中常见的样式建造。</OrnateWall.description>
 
-  <StoneBlockWall.label>经典石墙</StoneBlockWall.label>
+  <StoneBlockWall.label>传统石墙</StoneBlockWall.label>
   <StoneBlockWall.description>经典的石砌墙壁，坚固可靠。</StoneBlockWall.description>
 
   <OldStoneWall.label>古旧石墙</OldStoneWall.label>
@@ -33,7 +33,7 @@
   <CargoWall.label>货舱墙</CargoWall.label>
   <CargoWall.description>由相互扣合的金属板构成，常见于太空仓库及低气压环境。</CargoWall.description>
 
-  <RustySmoothWall.label>陈旧光面墙</RustySmoothWall.label>
+  <RustySmoothWall.label>陈旧光面钢墙</RustySmoothWall.label>
   <RustySmoothWall.description>表面光滑的钢制墙壁，因年代久远而褪色。</RustySmoothWall.description>
 
   <RustyIndWall.label>陈旧工业墙</RustyIndWall.label>

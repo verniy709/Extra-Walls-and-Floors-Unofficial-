@@ -1,25 +1,21 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <Patch>
+  <!-- Vanilla -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TerrainDef[defName="WoodPlankFloor"]</xpath>
+    <value>
+      <designatorDropdown>Floor_WoodPlank</designatorDropdown>
+    </value>
+  </Operation>
 
-	<!-- Vanilla -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TerrainDef[defName="SterileTile"]</xpath>
+    <value>
+      <designatorDropdown>Floor_Sterile</designatorDropdown>
+    </value>
+  </Operation>
 
-	<Operation Class="PatchOperationAdd">
-		<xpath>/Defs/TerrainDef[defName="WoodPlankFloor"]</xpath>
-		<value>
-			<designatorDropdown>Floor_WoodPlank</designatorDropdown>
-		</value>
-	</Operation>
-	
-	<Operation Class="PatchOperationAdd">
-		<xpath>/Defs/TerrainDef[defName="SterileTile"]</xpath>
-		<value>
-			<designatorDropdown>Floor_Sterile</designatorDropdown>
-		</value>
-	</Operation>
-
-	<Operation Class="PatchOperationRemove">
-		<xpath>/Defs/TerrainDef[@Name="TileMetalBase"]/designatorDropdown</xpath>
-	</Operation>
-
+  <Operation Class="PatchOperationRemove">
+    <xpath>/Defs/TerrainDef[@Name="TileMetalBase"]/designatorDropdown</xpath>
+  </Operation>
 </Patch>
-
