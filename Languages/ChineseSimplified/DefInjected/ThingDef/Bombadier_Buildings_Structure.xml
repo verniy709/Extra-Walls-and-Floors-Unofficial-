@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TownWall.label>泥板墙</TownWall.label>
+  <TownWall.description>用干泥或黏土作为隔热填料的板墙。</TownWall.description>
+
+  <LogWall.label>原木墙</LogWall.label>
+  <LogWall.description>用绳索捆扎伐下的原木而成的墙壁，是人类最早的庇护所形式之一。</LogWall.description>
+
+  <SmoothStoneWall.label>光滑石墙</SmoothStoneWall.label>
+  <SmoothStoneWall.description>经过打磨和抛光的石墙，外观更加美观。可用于扩建洞穴或替换受损的光滑岩壁。</SmoothStoneWall.description>
+
+  <OrnateWall.label>雕花石墙</OrnateWall.label>
+  <OrnateWall.description>工艺精湛的装饰性石墙，仿照中世纪遗迹中常见的样式建造。</OrnateWall.description>
+
+  <StoneBlockWall.label>经典石墙</StoneBlockWall.label>
+  <StoneBlockWall.description>经典的石砌墙壁，坚固可靠。</StoneBlockWall.description>
+
+  <OldStoneWall.label>古旧石墙</OldStoneWall.label>
+  <OldStoneWall.description>饱经岁月洗礼的石墙，别有一番韵味。</OldStoneWall.description>
+
+  <StoneTribeWall.label>部落石墙</StoneTribeWall.label>
+  <StoneTribeWall.description>饰有部落纹样的古朴石墙。</StoneTribeWall.description>
+
+  <IndWall.label>工业墙</IndWall.label>
+  <IndWall.description>由各种金属板无缝拼接而成的墙壁，具有异星风格的外观。</IndWall.description>
+
+  <PanelWall.label>波纹板墙</PanelWall.label>
+  <PanelWall.description>由波纹金属板构成的墙壁。常用于不注重外观，或需要快速建造坚固耐用墙体的场合。</PanelWall.description>
+
+  <ColonyWall.label>殖民地墙</ColonyWall.label>
+  <ColonyWall.description>太空殖民地风格的墙壁，适合殖民地的各类建筑。</ColonyWall.description>
+
+  <CargoWall.label>货舱墙</CargoWall.label>
+  <CargoWall.description>由相互扣合的金属板构成，常见于太空仓库及低气压环境。</CargoWall.description>
+
+  <RustySmoothWall.label>陈旧光面墙</RustySmoothWall.label>
+  <RustySmoothWall.description>表面光滑的钢制墙壁，因年代久远而褪色。</RustySmoothWall.description>
+
+  <RustyIndWall.label>陈旧工业墙</RustyIndWall.label>
+  <RustyIndWall.description>工业时代的波纹金属板墙，历经岁月，破旧不堪。</RustyIndWall.description>
+
+  <RustyPanelWall.label>陈旧钢板墙</RustyPanelWall.label>
+  <RustyPanelWall.description>外观颇具异星风格的陈旧钢板墙。</RustyPanelWall.description>
+
+  <RustyColonyWall.label>陈旧殖民地墙</RustyColonyWall.label>
+  <RustyColonyWall.description>仿佛来自荒废已久的太空殖民地，散发着阴森的气息。</RustyColonyWall.description>
+
+  <RustyCargoWall.label>陈旧货舱墙</RustyCargoWall.label>
+  <RustyCargoWall.description>外观宛如废弃的空间站墙壁。</RustyCargoWall.description>
+</LanguageData>

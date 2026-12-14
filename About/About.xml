@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ModMetaData>
+	<name>Extra Walls and Floors(Unofficial)</name>
+	<packageId>Verniy709.ExtraWallsAndFloors</packageId>
+	<author>Bombadier</author>
+	<url></url>
+	<supportedVersions>
+		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>Adds more wall and floor options to the game.</description>
+</ModMetaData>
